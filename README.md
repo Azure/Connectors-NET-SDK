@@ -217,7 +217,7 @@ The connector inventory below records shipped SDK coverage. Use [GitHub issues](
 
 ## Validated Connectors
 
-The SDK includes 103 generated typed connector clients. Catalog entries alone do not imply that a typed client is included. Rows marked SDK Generated have not been validated end-to-end. For validated rows, the operations column lists the methods that succeeded against a live Connector Namespace connection; "discovery only" means only that read was validated. The rows updated for 1.0.0 were validated with `Azure.Connectors.Sdk` 1.0.0 through the [Connectors-NET-Samples](https://github.com/Azure/Connectors-NET-Samples) functions.
+The SDK source includes 1,542 generated typed connector clients. Catalog entries alone do not imply that a typed client is included. Rows marked SDK Generated have not been validated end-to-end. For validated rows, the operations column lists the methods that succeeded against a live Connector Namespace connection; "discovery only" means only that read was validated. The rows updated for 1.0.0 were validated with `Azure.Connectors.Sdk` 1.0.0 through the [Connectors-NET-Samples](https://github.com/Azure/Connectors-NET-Samples) functions.
 
 | Connector | Status | Validated Operations |
 |-----------|--------|----------------------|

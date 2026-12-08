@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added 1,439 generated typed clients for publicly documented Logic Apps
+  connectors. Existing clients and connector-name constants are unchanged.
+
 ## [1.0.0] - 2026-11-16
 
 ### Added
