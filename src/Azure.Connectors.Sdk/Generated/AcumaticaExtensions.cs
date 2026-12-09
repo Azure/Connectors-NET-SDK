@@ -1166,4 +1166,4 @@ namespace Azure.Connectors.Sdk.Acumatica
     }
 
     #endregion Client
-    }
+}

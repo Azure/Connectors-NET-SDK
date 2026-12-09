@@ -249,1289 +249,1289 @@ namespace Azure.Connectors.Sdk.Dpirdweatherip.Models
         /// <summary>The percentage of observations recorded in the supplied period.}</summary>
         [JsonPropertyName("period")]
         public JsonElement? Period { get; set; }
-}
-
-/// <summary>
-/// Response for Get Single Weather Station
-/// </summary>
-public class GetStationResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>data</summary>
-    [JsonPropertyName("data")]
-    public StationModel Data { get; set; }
-}
-
-/// <summary>
-/// Response for Get Single Weather Station Availability
-/// </summary>
-public class GetWeatherStationAvailabilityResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public JsonElement? Metadata { get; set; }
-
-    /// <summary>data</summary>
-    [JsonPropertyName("data")]
-    public StationAvailabilitySummaryModel Data { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations Bulletins
-/// </summary>
-public class GetStationsBulletinsResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>Collection of Station Bulletins</summary>
-    [JsonPropertyName("collection")]
-    public List<StationBulletinsModel> Collection { get; set; }
-}
-
-/// <summary>
-/// Item in Collection of Station Bulletins
-/// </summary>
-public class StationBulletinsModel
-{
-    /// <summary>The unique identifier for a station. Case sensitive.</summary>
-    [JsonPropertyName("stationCode")]
-    public string StationCode { get; set; }
-
-    /// <summary>The human readable name of the weather station.</summary>
-    [JsonPropertyName("stationName")]
-    public string StationName { get; set; }
-
-    /// <summary>summaries</summary>
-    [JsonPropertyName("summaries")]
-    public List<JsonElement?> Summaries { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations Rainfall
-/// </summary>
-public class GetWeatherStationsRainfallResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<StationRainfallModel> Collection { get; set; }
-}
-
-/// <summary>
-/// Item in collection
-/// </summary>
-public class StationRainfallModel
-{
-    /// <summary>This is the unique case-sensitive weather station code.</summary>
-    [JsonPropertyName("stationCode")]
-    public string StationCode { get; set; }
-
-    /// <summary>This is the given name of the weather station.</summary>
-    [JsonPropertyName("stationName")]
-    public string StationName { get; set; }
-
-    /// <summary>Latitude of the weather station in decimal degrees, for displaying on a map.</summary>
-    [JsonPropertyName("latitude")]
-    public float? Latitude { get; set; }
-
-    /// <summary>Longitude of the weather station in decimal degrees, for displaying on a map.</summary>
-    [JsonPropertyName("longitude")]
-    public float? Longitude { get; set; }
-
-    /// <summary>The date and time of the last recording received from the weather station in UTC format.</summary>
-    [JsonPropertyName("dateTime")]
-    public string DateTime { get; set; }
-
-    /// <summary>A collection of rainfall summary values.</summary>
-    [JsonPropertyName("rainfall")]
-    public JsonElement? Rainfall { get; set; }
-
-    /// <summary>links</summary>
-    [JsonPropertyName("links")]
-    public List<JsonElement?> Links { get; set; }
-}
-
-/// <summary>
-/// Response for Get Single Weather Station Rainfall
-/// </summary>
-public class GetWeatherStationRainfallResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<StationRainfallModel> Collection { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations Extreme Conditions
-/// </summary>
-public class GetStationsExtremeConditionsResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<JsonElement?> Collection { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations Extreme Events
-/// </summary>
-public class GetStationsExtremeEventsResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>data</summary>
-    [JsonPropertyName("data")]
-    public StationExtremeEventModel Data { get; set; }
-}
-
-/// <summary>
-/// StationExtremeEventModel
-/// </summary>
-public class StationExtremeEventModel
-{
-    /// <summary>The interval used to generate the response. Calculated by the length of time between startDateTime and endDateTime</summary>
-    [JsonPropertyName("interval")]
-    public string Interval { get; set; }
-
-    /// <summary>stations</summary>
-    [JsonPropertyName("stations")]
-    public List<JsonElement?> Stations { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations Latest Data
-/// </summary>
-public class GetStationsLatestDataResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<StationLatestDataModel> Collection { get; set; }
-}
-
-/// <summary>
-/// Item in collection
-/// </summary>
-public class StationLatestDataModel
-{
-    /// <summary>The unique case-sensitive weather station code.</summary>
-    [JsonPropertyName("stationCode")]
-    public string StationCode { get; set; }
-
-    /// <summary>The given name of the weather station.</summary>
-    [JsonPropertyName("stationName")]
-    public string StationName { get; set; }
-
-    /// <summary>The date and time of the last recording received from the weather station in UTC format.</summary>
-    [JsonPropertyName("dateTime")]
-    public string DateTime { get; set; }
-
-    /// <summary>The latest recorded air temperature in degrees celsius</summary>
-    [JsonPropertyName("airTemperature")]
-    public float? AirTemperature { get; set; }
-
-    /// <summary>Lowest temperature recorded in the last 24 hrs from current time.</summary>
-    [JsonPropertyName("airTemperatureMinLast24Hrs")]
-    public float? AirTemperatureMinLast24Hrs { get; set; }
-
-    /// <summary>Highest temperature recorded in the last 24 hrs from current time.</summary>
-    [JsonPropertyName("airTemperatureMaxLast24Hrs")]
-    public float? AirTemperatureMaxLast24Hrs { get; set; }
-
-    /// <summary>The latest recorded apparent (&apos;feels like&apos;) air temperature in degrees celsius</summary>
-    [JsonPropertyName("apparentTemperature")]
-    public float? ApparentTemperature { get; set; }
-
-    /// <summary>The latest recorded apparent (&apos;feels like&apos;) air temperature in degrees celsius.</summary>
-    [JsonPropertyName("barometricPressure")]
-    public string BarometricPressure { get; set; }
-
-    /// <summary>The latest recorded relative humidity percentage [%].</summary>
-    [JsonPropertyName("relativeHumidity")]
-    public float? RelativeHumidity { get; set; }
-
-    /// <summary>The latest recorded soil temperature at a depth of 4 centimeters [cm] in degrees celsius [°C].</summary>
-    [JsonPropertyName("soilTemperature")]
-    public float? SoilTemperature { get; set; }
-
-    /// <summary>The latest recorded dewpoint temperature in degrees celsius.</summary>
-    [JsonPropertyName("dewPoint")]
-    public float? DewPoint { get; set; }
-
-    /// <summary>The latest recorded deltaT temperature in degrees celsius.</summary>
-    [JsonPropertyName("deltaT")]
-    public float? DeltaT { get; set; }
-
-    /// <summary>This is the wet bulb temperature in degrees celsius at the specified time of recording.</summary>
-    [JsonPropertyName("wetBulb")]
-    public float? WetBulb { get; set; }
-
-    /// <summary>Spraying conditions are based on deltaT. The available values are “unsuitable”, “marginal” and “preferred”. These values are calculated in the following ways: * unsuitable – will be returned when Delta T is below 2 degrees celcius or greater than 10 degrees celcius. * marginal – will be returned when Delta T is between 8 degrees celcius and 10 degrees celcius. * preferred – will be returned when Delta T is between 2 degrees celcius and 8 degrees celcius</summary>
-    [JsonPropertyName("sprayingConditions")]
-    public string SprayingConditions { get; set; }
-
-    /// <summary>The solar exposure from 12am in kilojoules per square meter [kJ/m2].</summary>
-    [JsonPropertyName("solarExposure")]
-    public float? SolarExposure { get; set; }
-
-    /// <summary>The latest solar irradiance in watt per square meters [W/m2].</summary>
-    [JsonPropertyName("solarIrradiance")]
-    public int? SolarIrradiance { get; set; }
-
-    /// <summary>wind</summary>
-    [JsonPropertyName("wind")]
-    public List<JsonElement?> Wind { get; set; }
-
-    /// <summary>Short crop evapotranspiration from 12am (midnight) calculated using the FAO56 Penman-Monteith evapotranspiration at 0.12 metres [m].</summary>
-    [JsonPropertyName("etoShortCrop")]
-    public float? EtoShortCrop { get; set; }
-
-    /// <summary>Tall crop evapotranspiration from 12am (midnight) calculated using the FAO56 Penman-Monteith evapotranspiration at 0.5 metres [m].</summary>
-    [JsonPropertyName("etoTallCrop")]
-    public float? EtoTallCrop { get; set; }
-
-    /// <summary>Short crop evapotranspiration calculated over the 24 hours to 3pm using the FAO56 Penman-Monteith evapotranspiration at 0.12 metres. The value is not available (returning null) until after 3pm.</summary>
-    [JsonPropertyName("etoShortCropTo3PM")]
-    public float? EtoShortCropTo3PM { get; set; }
-
-    /// <summary>Tall crop evapotranspiration calculated over the 24 hours to 3pm using the FAO56 Penman-Monteith evapotranspiration at 0.5 metres [m]. The value is not available (returning null) until after 3pm.</summary>
-    [JsonPropertyName("etoTallCropTo3PM")]
-    public float? EtoTallCropTo3PM { get; set; }
-
-    /// <summary>The total rainfall in millimeters [mm] since 9am</summary>
-    [JsonPropertyName("rainfallSince9AM")]
-    public int? RainfallSince9AM { get; set; }
-
-    /// <summary>The total rainfall in millimeters [mm] in the 24 hours to 3pm. The value is not available (returning null) until after 3pm.</summary>
-    [JsonPropertyName("rainfallTo3PM")]
-    public int? RainfallTo3PM { get; set; }
-
-    /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. This value is based on the 24 hours to 9am on the specified day.</summary>
-    [JsonPropertyName("panEvaporation")]
-    public float? PanEvaporation { get; set; }
-
-    /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. This value is based on the 24 hours from 12am (midnight) on the specified day.</summary>
-    [JsonPropertyName("panEvaporation12AM")]
-    public float? PanEvaporation12AM { get; set; }
-
-    /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. This value is based on the 24 hours to 3pm on the specified day. The value is not available (returning null) until after 3pm.</summary>
-    [JsonPropertyName("panEvaporationTo3PM")]
-    public float? PanEvaporationTo3PM { get; set; }
-
-    /// <summary>erosionConditionSince12AM</summary>
-    [JsonPropertyName("erosionConditionSince12AM")]
-    public JsonElement? ErosionConditionSince12AM { get; set; }
-
-    /// <summary>frostConditionSince9AM</summary>
-    [JsonPropertyName("frostConditionSince9AM")]
-    public JsonElement? FrostConditionSince9AM { get; set; }
-
-    /// <summary>heatConditionSince12AM</summary>
-    [JsonPropertyName("heatConditionSince12AM")]
-    public JsonElement? HeatConditionSince12AM { get; set; }
-
-    /// <summary>batteryVoltage</summary>
-    [JsonPropertyName("batteryVoltage")]
-    public float? BatteryVoltage { get; set; }
-
-    /// <summary>errors</summary>
-    [JsonPropertyName("errors")]
-    public JsonElement? Errors { get; set; }
-}
-
-/// <summary>
-/// Response for Get Single Weather Station Bulletins
-/// </summary>
-public class GetStationBulletinsResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>data</summary>
-    [JsonPropertyName("data")]
-    public StationBulletinsModel Data { get; set; }
-}
-
-/// <summary>
-/// Response for Get Single Weather Station Latest Data
-/// </summary>
-public class GetStationLatestDataResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>data</summary>
-    [JsonPropertyName("data")]
-    public StationLatestDataModel Data { get; set; }
-}
-
-/// <summary>
-/// Response for Get Single Weather Station Minute Data
-/// </summary>
-public class GetStationMinuteDataResponse
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<SingleStationDataModel> Collection { get; set; }
-}
-
-/// <summary>
-/// Item in collection
-/// </summary>
-public class SingleStationDataModel
-{
-    /// <summary>The date and time the recording was made by the weather station in UTC format.</summary>
-    [JsonPropertyName("dateTime")]
-    public string DateTime { get; set; }
-
-    /// <summary>This is the air temperature in degrees celsius at the specified time of recording.</summary>
-    [JsonPropertyName("airTemperature")]
-    public float? AirTemperature { get; set; }
-
-    /// <summary>This is the relative humidity percentage [%] at the specified time of recording.</summary>
-    [JsonPropertyName("relativeHumidity")]
-    public float? RelativeHumidity { get; set; }
-
-    /// <summary>This is the soil temperature at a depth of 4 centimeters [cm] in degrees celsius at the specified time of recording. Some stations are not equipped with soil sensors.</summary>
-    [JsonPropertyName("soilTemperature")]
-    public float? SoilTemperature { get; set; }
-
-    /// <summary>This is the solar irradiance in watt per square meter [W/m2] at the specified time of recording.</summary>
-    [JsonPropertyName("solarIrradiance")]
-    public int? SolarIrradiance { get; set; }
-
-    /// <summary>This is the rainfall in [mm] at the specified time of recording.</summary>
-    [JsonPropertyName("rainfall")]
-    public int? Rainfall { get; set; }
-
-    /// <summary>This is the dewpoint temperature in degrees celsius at the specified time of recording.</summary>
-    [JsonPropertyName("dewPoint")]
-    public float? DewPoint { get; set; }
-
-    /// <summary>This is the wet bulb temperature in degrees celsius at the specified time of recording.</summary>
-    [JsonPropertyName("wetBulb")]
-    public float? WetBulb { get; set; }
-
-    /// <summary>wind</summary>
-    [JsonPropertyName("wind")]
-    public List<JsonElement?> Wind { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations 15min Summary
-/// </summary>
-public class MultiStationSummarySchemaModel
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<JsonElement?> Collection { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations 15min Summary Timeseries
-/// </summary>
-public class StationTimeSeriesSchemaModel
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<StationTimeSeriesModel> Collection { get; set; }
-}
-
-/// <summary>
-/// Item in collection
-/// </summary>
-public class StationTimeSeriesModel
-{
-    /// <summary>The unique identifier for a station. Case sensitive.</summary>
-    [JsonPropertyName("stationCode")]
-    public string StationCode { get; set; }
-
-    /// <summary>The human readable name of the weather station.</summary>
-    [JsonPropertyName("stationName")]
-    public string StationName { get; set; }
-
-    /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("panEvaporation")]
-    public List<JsonElement?> PanEvaporation { get; set; }
-
-    /// <summary>The accumulated richardson chill units. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("richardsonUnits")]
-    public List<JsonElement?> RichardsonUnits { get; set; }
-
-    /// <summary>The number of hours that were measured below 7.2 degrees celsius [°C] . In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("chillHours")]
-    public List<JsonElement?> ChillHours { get; set; }
-
-    /// <summary>The solar exposure for the period in kilojoules per square meters [kJ/m2]. In case of a daily summary (interval = &apos;daily&apos;), this value is the solar exposure observed in the 24 hours from 12 am (midnight) on the specified day.</summary>
-    [JsonPropertyName("solarExposure")]
-    public List<JsonElement?> SolarExposure { get; set; }
-
-    /// <summary>The total rainfall for the period in millimeters [mm]. In case of a daily summary (interval = &apos;daily&apos;), this value is the total rainfall observed in the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("rainfall")]
-    public List<JsonElement?> Rainfall { get; set; }
-
-    /// <summary>Number of errors within the specified period.</summary>
-    [JsonPropertyName("errors")]
-    public List<JsonElement?> Errors { get; set; }
-
-    /// <summary>The calendar based time-period of the specified interval. For monthly and yearly intervals, standard calendar periods are used for the period bounds rather than the actual summary periods. Please note the actual summary period for monthly and yearly are based on daily summaries, so accordingly the corresponding measurements that are offset from midnight will start at 9am the day before the period or finish at 9am the day after the period.</summary>
-    [JsonPropertyName("period")]
-    public JsonElement? Period { get; set; }
-
-    /// <summary>The observed air temperature in degrees celsius.</summary>
-    [JsonPropertyName("airTemperature")]
-    public JsonElement? AirTemperature { get; set; }
-
-    /// <summary>The apparent (&apos;feels like&apos;) air temperature in degrees celsius.</summary>
-    [JsonPropertyName("apparentAirTemperature")]
-    public JsonElement? ApparentAirTemperature { get; set; }
-
-    /// <summary>The observed relative humidity percentage [%].</summary>
-    [JsonPropertyName("relativeHumidity")]
-    public JsonElement? RelativeHumidity { get; set; }
-
-    /// <summary>The dewpoint observed within the period in degrees celsius.</summary>
-    [JsonPropertyName("dewPoint")]
-    public JsonElement? DewPoint { get; set; }
-
-    /// <summary></summary>
-    [JsonPropertyName("evapotranspiration")]
-    public JsonElement? Evapotranspiration { get; set; }
-
-    /// <summary>Erosion Condition</summary>
-    [JsonPropertyName("erosionCondition")]
-    public JsonElement? ErosionCondition { get; set; }
-
-    /// <summary>The soil temperature observed at 4 cm depth within the period in degrees celsius.</summary>
-    [JsonPropertyName("soilTemperature")]
-    public JsonElement? SoilTemperature { get; set; }
-
-    /// <summary>The deltaT observed within the period in degrees celsius [°C].</summary>
-    [JsonPropertyName("deltaT")]
-    public JsonElement? DeltaT { get; set; }
-
-    /// <summary>The wet bulb temperature observed within the period in degrees celsius [°C].</summary>
-    [JsonPropertyName("wetBulb")]
-    public JsonElement? WetBulb { get; set; }
-
-    /// <summary>The wind observations of one or more wind sensors at various heights.</summary>
-    [JsonPropertyName("wind")]
-    public List<JsonElement?> Wind { get; set; }
-
-    /// <summary>The barometric pressure observed within the period in hectopascals [hPa]</summary>
-    [JsonPropertyName("barometricPressure")]
-    public JsonElement? BarometricPressure { get; set; }
-
-    /// <summary></summary>
-    [JsonPropertyName("frostCondition")]
-    public JsonElement? FrostCondition { get; set; }
-
-    /// <summary></summary>
-    [JsonPropertyName("heatCondition")]
-    public JsonElement? HeatCondition { get; set; }
-
-    /// <summary></summary>
-    [JsonPropertyName("battery")]
-    public JsonElement? Battery { get; set; }
-
-    /// <summary></summary>
-    [JsonPropertyName("observations")]
-    public JsonElement? Observations { get; set; }
-}
-
-/// <summary>
-/// Response for Get Single Weather Station 15min Summary
-/// </summary>
-public class SingleStationSummarySchemaModel
-{
-    /// <summary>metadata</summary>
-    [JsonPropertyName("metadata")]
-    public ApiMetadataModel Metadata { get; set; }
-
-    /// <summary>data</summary>
-    [JsonPropertyName("data")]
-    public JsonElement? Data { get; set; }
-}
-
-/// <summary>
-/// Response for Get Weather Stations for Lookup
-/// </summary>
-public class GetStationsMinimalResponse
-{
-    /// <summary>collection</summary>
-    [JsonPropertyName("collection")]
-    public List<JsonElement?> Collection { get; set; }
-}
-
-/// <summary>
-/// summaries
-/// </summary>
-public class StationSummaryModel
-{
-    /// <summary>The time-period of the specified interval.</summary>
-    [JsonPropertyName("period")]
-    public JsonElement? Period { get; set; }
-
-    /// <summary>The observed air temperature in degrees celsius.</summary>
-    [JsonPropertyName("airTemperature")]
-    public JsonElement? AirTemperature { get; set; }
-
-    /// <summary>The apparent (&apos;feels like&apos;) air temperature in degrees celsius.</summary>
-    [JsonPropertyName("apparentAirTemperature")]
-    public JsonElement? ApparentAirTemperature { get; set; }
-
-    /// <summary>The observed relative humidity percentage [%].</summary>
-    [JsonPropertyName("relativeHumidity")]
-    public JsonElement? RelativeHumidity { get; set; }
-
-    /// <summary>The dewpoint observed within the period in degrees celsius.</summary>
-    [JsonPropertyName("dewPoint")]
-    public JsonElement? DewPoint { get; set; }
-
-    /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("panEvaporation")]
-    public float? PanEvaporation { get; set; }
-
-    /// <summary>evapotranspiration</summary>
-    [JsonPropertyName("evapotranspiration")]
-    public JsonElement? Evapotranspiration { get; set; }
-
-    /// <summary>The accumulated richardson chill units. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("richardsonUnits")]
-    public float? RichardsonUnits { get; set; }
-
-    /// <summary>The number of hours that were measured below 7.2 degrees celsius. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("chillHours")]
-    public int? ChillHours { get; set; }
-
-    /// <summary>The solar exposure for the period in kilojoules per square meters [kJ/m2]. In case of a daily summary (interval = &apos;daily&apos;), this value is the solar exposure observed in the 24 hours from 12 am (midnight) on the specified day.</summary>
-    [JsonPropertyName("solarExposure")]
-    public float? SolarExposure { get; set; }
-
-    /// <summary>The total rainfall for the period in millimeters [mm]. In case of a daily summary (interval = &apos;daily&apos;), this value is the total rainfall observed in the 24 hours to 9 am on the specified day.</summary>
-    [JsonPropertyName("rainfall")]
-    public float? Rainfall { get; set; }
-
-    /// <summary>Erosion Condition</summary>
-    [JsonPropertyName("erosionCondition")]
-    public JsonElement? ErosionCondition { get; set; }
-
-    /// <summary>The soil temperature observed at 4 cm depth within the period in degrees celsius.</summary>
-    [JsonPropertyName("soilTemperature")]
-    public JsonElement? SoilTemperature { get; set; }
-
-    /// <summary>The deltaT observed within the period in degrees celsius</summary>
-    [JsonPropertyName("deltaT")]
-    public JsonElement? DeltaT { get; set; }
-
-    /// <summary>The wet bulb temperature observed within the period in degrees celsius.</summary>
-    [JsonPropertyName("wetBulb")]
-    public JsonElement? WetBulb { get; set; }
-
-    /// <summary>wind</summary>
-    [JsonPropertyName("wind")]
-    public List<JsonElement?> Wind { get; set; }
-
-    /// <summary>barometricPressure</summary>
-    [JsonPropertyName("barometricPressure")]
-    public string BarometricPressure { get; set; }
-
-    /// <summary>Frost Condition</summary>
-    [JsonPropertyName("frostCondition")]
-    public JsonElement? FrostCondition { get; set; }
-
-    /// <summary>Heat Condition</summary>
-    [JsonPropertyName("heatCondition")]
-    public JsonElement? HeatCondition { get; set; }
-
-    /// <summary>Battery</summary>
-    [JsonPropertyName("battery")]
-    public JsonElement? Battery { get; set; }
-
-    /// <summary>Number of errors within the specified period.</summary>
-    [JsonPropertyName("errors")]
-    public int? Errors { get; set; }
-}
-
-#endregion Types
-
-#region Model Factory
-
-/// <summary>
-/// Model factory for creating instances of Dpirdweatherip models.
-/// Use these factory methods to construct model instances in tests and scenarios
-/// where output-only properties (with init-only setters) need to be populated.
-/// </summary>
-public static class DpirdweatheripModelFactory
-{
-    /// <summary>
-    /// Creates a new instance of <see cref="GetStationsResponse"/>.
-    /// </summary>
-    public static GetStationsResponse GetStationsResponse(
-        ApiMetadataModel metadata = default,
-        List<StationModel> collection = default)
-    {
-        return new GetStationsResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="ApiMetadataModel"/>.
+    /// Response for Get Single Weather Station
     /// </summary>
-    public static ApiMetadataModel ApiMetadataModel(
-        int? status = default,
-        List<JsonElement?> links = default,
-        PaginationModel collection = default)
+    public class GetStationResponse
     {
-        return new ApiMetadataModel
-        {
-            Status = status,
-            Links = links,
-            Collection = collection,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>data</summary>
+        [JsonPropertyName("data")]
+        public StationModel Data { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="PaginationModel"/>.
+    /// Response for Get Single Weather Station Availability
     /// </summary>
-    public static PaginationModel PaginationModel(
-        int? count = default,
-        int? limit = default,
-        int? offset = default,
-        List<JsonElement?> links = default)
+    public class GetWeatherStationAvailabilityResponse
     {
-        return new PaginationModel
-        {
-            Count = count,
-            Limit = limit,
-            Offset = offset,
-            Links = links,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public JsonElement? Metadata { get; set; }
+
+        /// <summary>data</summary>
+        [JsonPropertyName("data")]
+        public StationAvailabilitySummaryModel Data { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="StationModel"/>.
+    /// Response for Get Weather Stations Bulletins
     /// </summary>
-    public static StationModel StationModel(
-        string stationCode = default,
-        string stationName = default,
-        float? latitude = default,
-        float? longitude = default,
-        string owner = default,
-        string ownerCode = default,
-        int? altitude = default,
-        string model = default,
-        JsonElement? capabilities = default,
-        string startDate = default,
-        string endDate = default,
-        bool? online = default,
-        float? probeHeight = default,
-        float? rainGaugeHeight = default,
-        List<int?> windProbeHeights = default,
-        string comments = default,
-        string status = default,
-        string jobNumber = default,
-        List<JsonElement?> links = default)
+    public class GetStationsBulletinsResponse
     {
-        return new StationModel
-        {
-            StationCode = stationCode,
-            StationName = stationName,
-            Latitude = latitude,
-            Longitude = longitude,
-            Owner = owner,
-            OwnerCode = ownerCode,
-            Altitude = altitude,
-            Model = model,
-            Capabilities = capabilities,
-            StartDate = startDate,
-            EndDate = endDate,
-            Online = online,
-            ProbeHeight = probeHeight,
-            RainGaugeHeight = rainGaugeHeight,
-            WindProbeHeights = windProbeHeights,
-            Comments = comments,
-            Status = status,
-            JobNumber = jobNumber,
-            Links = links,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>Collection of Station Bulletins</summary>
+        [JsonPropertyName("collection")]
+        public List<StationBulletinsModel> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationsAvailabilityResponse"/>.
+    /// Item in Collection of Station Bulletins
     /// </summary>
-    public static GetStationsAvailabilityResponse GetStationsAvailabilityResponse(
-        ApiMetadataModel metadata = default,
-        List<StationAvailabilitySummaryModel> collection = default)
+    public class StationBulletinsModel
     {
-        return new GetStationsAvailabilityResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
+        /// <summary>The unique identifier for a station. Case sensitive.</summary>
+        [JsonPropertyName("stationCode")]
+        public string StationCode { get; set; }
+
+        /// <summary>The human readable name of the weather station.</summary>
+        [JsonPropertyName("stationName")]
+        public string StationName { get; set; }
+
+        /// <summary>summaries</summary>
+        [JsonPropertyName("summaries")]
+        public List<JsonElement?> Summaries { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="StationAvailabilitySummaryModel"/>.
+    /// Response for Get Weather Stations Rainfall
     /// </summary>
-    public static StationAvailabilitySummaryModel StationAvailabilitySummaryModel(
-        string stationCode = default,
-        string stationName = default,
-        string dateTime = default,
-        StationAvailabilityModel availability = default,
-        List<JsonElement?> links = default)
+    public class GetWeatherStationsRainfallResponse
     {
-        return new StationAvailabilitySummaryModel
-        {
-            StationCode = stationCode,
-            StationName = stationName,
-            DateTime = dateTime,
-            Availability = availability,
-            Links = links,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<StationRainfallModel> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="StationAvailabilityModel"/>.
+    /// Item in collection
     /// </summary>
-    public static StationAvailabilityModel StationAvailabilityModel(
-        JsonElement? to9AM = default,
-        JsonElement? since9AM = default,
-        JsonElement? since12AM = default,
-        JsonElement? currentHour = default,
-        JsonElement? last24Hours = default,
-        JsonElement? last7Days = default,
-        JsonElement? last14Days = default,
-        JsonElement? monthToDate = default,
-        JsonElement? yearToDate = default,
-        JsonElement? period = default)
+    public class StationRainfallModel
     {
-        return new StationAvailabilityModel
-        {
-            To9AM = to9AM,
-            Since9AM = since9AM,
-            Since12AM = since12AM,
-            CurrentHour = currentHour,
-            Last24Hours = last24Hours,
-            Last7Days = last7Days,
-            Last14Days = last14Days,
-            MonthToDate = monthToDate,
-            YearToDate = yearToDate,
-            Period = period,
-        };
+        /// <summary>This is the unique case-sensitive weather station code.</summary>
+        [JsonPropertyName("stationCode")]
+        public string StationCode { get; set; }
+
+        /// <summary>This is the given name of the weather station.</summary>
+        [JsonPropertyName("stationName")]
+        public string StationName { get; set; }
+
+        /// <summary>Latitude of the weather station in decimal degrees, for displaying on a map.</summary>
+        [JsonPropertyName("latitude")]
+        public float? Latitude { get; set; }
+
+        /// <summary>Longitude of the weather station in decimal degrees, for displaying on a map.</summary>
+        [JsonPropertyName("longitude")]
+        public float? Longitude { get; set; }
+
+        /// <summary>The date and time of the last recording received from the weather station in UTC format.</summary>
+        [JsonPropertyName("dateTime")]
+        public string DateTime { get; set; }
+
+        /// <summary>A collection of rainfall summary values.</summary>
+        [JsonPropertyName("rainfall")]
+        public JsonElement? Rainfall { get; set; }
+
+        /// <summary>links</summary>
+        [JsonPropertyName("links")]
+        public List<JsonElement?> Links { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationResponse"/>.
+    /// Response for Get Single Weather Station Rainfall
     /// </summary>
-    public static GetStationResponse GetStationResponse(
-        ApiMetadataModel metadata = default,
-        StationModel data = default)
+    public class GetWeatherStationRainfallResponse
     {
-        return new GetStationResponse
-        {
-            Metadata = metadata,
-            Data = data,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<StationRainfallModel> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetWeatherStationAvailabilityResponse"/>.
+    /// Response for Get Weather Stations Extreme Conditions
     /// </summary>
-    public static GetWeatherStationAvailabilityResponse GetWeatherStationAvailabilityResponse(
-        JsonElement? metadata = default,
-        StationAvailabilitySummaryModel data = default)
+    public class GetStationsExtremeConditionsResponse
     {
-        return new GetWeatherStationAvailabilityResponse
-        {
-            Metadata = metadata,
-            Data = data,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<JsonElement?> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationsBulletinsResponse"/>.
+    /// Response for Get Weather Stations Extreme Events
     /// </summary>
-    public static GetStationsBulletinsResponse GetStationsBulletinsResponse(
-        ApiMetadataModel metadata = default,
-        List<StationBulletinsModel> collection = default)
+    public class GetStationsExtremeEventsResponse
     {
-        return new GetStationsBulletinsResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>data</summary>
+        [JsonPropertyName("data")]
+        public StationExtremeEventModel Data { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="StationBulletinsModel"/>.
+    /// StationExtremeEventModel
     /// </summary>
-    public static StationBulletinsModel StationBulletinsModel(
-        string stationCode = default,
-        string stationName = default,
-        List<JsonElement?> summaries = default)
+    public class StationExtremeEventModel
     {
-        return new StationBulletinsModel
-        {
-            StationCode = stationCode,
-            StationName = stationName,
-            Summaries = summaries,
-        };
+        /// <summary>The interval used to generate the response. Calculated by the length of time between startDateTime and endDateTime</summary>
+        [JsonPropertyName("interval")]
+        public string Interval { get; set; }
+
+        /// <summary>stations</summary>
+        [JsonPropertyName("stations")]
+        public List<JsonElement?> Stations { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetWeatherStationsRainfallResponse"/>.
+    /// Response for Get Weather Stations Latest Data
     /// </summary>
-    public static GetWeatherStationsRainfallResponse GetWeatherStationsRainfallResponse(
-        ApiMetadataModel metadata = default,
-        List<StationRainfallModel> collection = default)
+    public class GetStationsLatestDataResponse
     {
-        return new GetWeatherStationsRainfallResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<StationLatestDataModel> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="StationRainfallModel"/>.
+    /// Item in collection
     /// </summary>
-    public static StationRainfallModel StationRainfallModel(
-        string stationCode = default,
-        string stationName = default,
-        float? latitude = default,
-        float? longitude = default,
-        string dateTime = default,
-        JsonElement? rainfall = default,
-        List<JsonElement?> links = default)
+    public class StationLatestDataModel
     {
-        return new StationRainfallModel
-        {
-            StationCode = stationCode,
-            StationName = stationName,
-            Latitude = latitude,
-            Longitude = longitude,
-            DateTime = dateTime,
-            Rainfall = rainfall,
-            Links = links,
-        };
+        /// <summary>The unique case-sensitive weather station code.</summary>
+        [JsonPropertyName("stationCode")]
+        public string StationCode { get; set; }
+
+        /// <summary>The given name of the weather station.</summary>
+        [JsonPropertyName("stationName")]
+        public string StationName { get; set; }
+
+        /// <summary>The date and time of the last recording received from the weather station in UTC format.</summary>
+        [JsonPropertyName("dateTime")]
+        public string DateTime { get; set; }
+
+        /// <summary>The latest recorded air temperature in degrees celsius</summary>
+        [JsonPropertyName("airTemperature")]
+        public float? AirTemperature { get; set; }
+
+        /// <summary>Lowest temperature recorded in the last 24 hrs from current time.</summary>
+        [JsonPropertyName("airTemperatureMinLast24Hrs")]
+        public float? AirTemperatureMinLast24Hrs { get; set; }
+
+        /// <summary>Highest temperature recorded in the last 24 hrs from current time.</summary>
+        [JsonPropertyName("airTemperatureMaxLast24Hrs")]
+        public float? AirTemperatureMaxLast24Hrs { get; set; }
+
+        /// <summary>The latest recorded apparent (&apos;feels like&apos;) air temperature in degrees celsius</summary>
+        [JsonPropertyName("apparentTemperature")]
+        public float? ApparentTemperature { get; set; }
+
+        /// <summary>The latest recorded apparent (&apos;feels like&apos;) air temperature in degrees celsius.</summary>
+        [JsonPropertyName("barometricPressure")]
+        public string BarometricPressure { get; set; }
+
+        /// <summary>The latest recorded relative humidity percentage [%].</summary>
+        [JsonPropertyName("relativeHumidity")]
+        public float? RelativeHumidity { get; set; }
+
+        /// <summary>The latest recorded soil temperature at a depth of 4 centimeters [cm] in degrees celsius [°C].</summary>
+        [JsonPropertyName("soilTemperature")]
+        public float? SoilTemperature { get; set; }
+
+        /// <summary>The latest recorded dewpoint temperature in degrees celsius.</summary>
+        [JsonPropertyName("dewPoint")]
+        public float? DewPoint { get; set; }
+
+        /// <summary>The latest recorded deltaT temperature in degrees celsius.</summary>
+        [JsonPropertyName("deltaT")]
+        public float? DeltaT { get; set; }
+
+        /// <summary>This is the wet bulb temperature in degrees celsius at the specified time of recording.</summary>
+        [JsonPropertyName("wetBulb")]
+        public float? WetBulb { get; set; }
+
+        /// <summary>Spraying conditions are based on deltaT. The available values are “unsuitable”, “marginal” and “preferred”. These values are calculated in the following ways: * unsuitable – will be returned when Delta T is below 2 degrees celcius or greater than 10 degrees celcius. * marginal – will be returned when Delta T is between 8 degrees celcius and 10 degrees celcius. * preferred – will be returned when Delta T is between 2 degrees celcius and 8 degrees celcius</summary>
+        [JsonPropertyName("sprayingConditions")]
+        public string SprayingConditions { get; set; }
+
+        /// <summary>The solar exposure from 12am in kilojoules per square meter [kJ/m2].</summary>
+        [JsonPropertyName("solarExposure")]
+        public float? SolarExposure { get; set; }
+
+        /// <summary>The latest solar irradiance in watt per square meters [W/m2].</summary>
+        [JsonPropertyName("solarIrradiance")]
+        public int? SolarIrradiance { get; set; }
+
+        /// <summary>wind</summary>
+        [JsonPropertyName("wind")]
+        public List<JsonElement?> Wind { get; set; }
+
+        /// <summary>Short crop evapotranspiration from 12am (midnight) calculated using the FAO56 Penman-Monteith evapotranspiration at 0.12 metres [m].</summary>
+        [JsonPropertyName("etoShortCrop")]
+        public float? EtoShortCrop { get; set; }
+
+        /// <summary>Tall crop evapotranspiration from 12am (midnight) calculated using the FAO56 Penman-Monteith evapotranspiration at 0.5 metres [m].</summary>
+        [JsonPropertyName("etoTallCrop")]
+        public float? EtoTallCrop { get; set; }
+
+        /// <summary>Short crop evapotranspiration calculated over the 24 hours to 3pm using the FAO56 Penman-Monteith evapotranspiration at 0.12 metres. The value is not available (returning null) until after 3pm.</summary>
+        [JsonPropertyName("etoShortCropTo3PM")]
+        public float? EtoShortCropTo3PM { get; set; }
+
+        /// <summary>Tall crop evapotranspiration calculated over the 24 hours to 3pm using the FAO56 Penman-Monteith evapotranspiration at 0.5 metres [m]. The value is not available (returning null) until after 3pm.</summary>
+        [JsonPropertyName("etoTallCropTo3PM")]
+        public float? EtoTallCropTo3PM { get; set; }
+
+        /// <summary>The total rainfall in millimeters [mm] since 9am</summary>
+        [JsonPropertyName("rainfallSince9AM")]
+        public int? RainfallSince9AM { get; set; }
+
+        /// <summary>The total rainfall in millimeters [mm] in the 24 hours to 3pm. The value is not available (returning null) until after 3pm.</summary>
+        [JsonPropertyName("rainfallTo3PM")]
+        public int? RainfallTo3PM { get; set; }
+
+        /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. This value is based on the 24 hours to 9am on the specified day.</summary>
+        [JsonPropertyName("panEvaporation")]
+        public float? PanEvaporation { get; set; }
+
+        /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. This value is based on the 24 hours from 12am (midnight) on the specified day.</summary>
+        [JsonPropertyName("panEvaporation12AM")]
+        public float? PanEvaporation12AM { get; set; }
+
+        /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. This value is based on the 24 hours to 3pm on the specified day. The value is not available (returning null) until after 3pm.</summary>
+        [JsonPropertyName("panEvaporationTo3PM")]
+        public float? PanEvaporationTo3PM { get; set; }
+
+        /// <summary>erosionConditionSince12AM</summary>
+        [JsonPropertyName("erosionConditionSince12AM")]
+        public JsonElement? ErosionConditionSince12AM { get; set; }
+
+        /// <summary>frostConditionSince9AM</summary>
+        [JsonPropertyName("frostConditionSince9AM")]
+        public JsonElement? FrostConditionSince9AM { get; set; }
+
+        /// <summary>heatConditionSince12AM</summary>
+        [JsonPropertyName("heatConditionSince12AM")]
+        public JsonElement? HeatConditionSince12AM { get; set; }
+
+        /// <summary>batteryVoltage</summary>
+        [JsonPropertyName("batteryVoltage")]
+        public float? BatteryVoltage { get; set; }
+
+        /// <summary>errors</summary>
+        [JsonPropertyName("errors")]
+        public JsonElement? Errors { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetWeatherStationRainfallResponse"/>.
+    /// Response for Get Single Weather Station Bulletins
     /// </summary>
-    public static GetWeatherStationRainfallResponse GetWeatherStationRainfallResponse(
-        ApiMetadataModel metadata = default,
-        List<StationRainfallModel> collection = default)
+    public class GetStationBulletinsResponse
     {
-        return new GetWeatherStationRainfallResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>data</summary>
+        [JsonPropertyName("data")]
+        public StationBulletinsModel Data { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationsExtremeConditionsResponse"/>.
+    /// Response for Get Single Weather Station Latest Data
     /// </summary>
-    public static GetStationsExtremeConditionsResponse GetStationsExtremeConditionsResponse(
-        ApiMetadataModel metadata = default,
-        List<JsonElement?> collection = default)
+    public class GetStationLatestDataResponse
     {
-        return new GetStationsExtremeConditionsResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>data</summary>
+        [JsonPropertyName("data")]
+        public StationLatestDataModel Data { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationsExtremeEventsResponse"/>.
+    /// Response for Get Single Weather Station Minute Data
     /// </summary>
-    public static GetStationsExtremeEventsResponse GetStationsExtremeEventsResponse(
-        ApiMetadataModel metadata = default,
-        StationExtremeEventModel data = default)
+    public class GetStationMinuteDataResponse
     {
-        return new GetStationsExtremeEventsResponse
-        {
-            Metadata = metadata,
-            Data = data,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<SingleStationDataModel> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="StationExtremeEventModel"/>.
+    /// Item in collection
     /// </summary>
-    public static StationExtremeEventModel StationExtremeEventModel(
-        string interval = default,
-        List<JsonElement?> stations = default)
+    public class SingleStationDataModel
     {
-        return new StationExtremeEventModel
-        {
-            Interval = interval,
-            Stations = stations,
-        };
+        /// <summary>The date and time the recording was made by the weather station in UTC format.</summary>
+        [JsonPropertyName("dateTime")]
+        public string DateTime { get; set; }
+
+        /// <summary>This is the air temperature in degrees celsius at the specified time of recording.</summary>
+        [JsonPropertyName("airTemperature")]
+        public float? AirTemperature { get; set; }
+
+        /// <summary>This is the relative humidity percentage [%] at the specified time of recording.</summary>
+        [JsonPropertyName("relativeHumidity")]
+        public float? RelativeHumidity { get; set; }
+
+        /// <summary>This is the soil temperature at a depth of 4 centimeters [cm] in degrees celsius at the specified time of recording. Some stations are not equipped with soil sensors.</summary>
+        [JsonPropertyName("soilTemperature")]
+        public float? SoilTemperature { get; set; }
+
+        /// <summary>This is the solar irradiance in watt per square meter [W/m2] at the specified time of recording.</summary>
+        [JsonPropertyName("solarIrradiance")]
+        public int? SolarIrradiance { get; set; }
+
+        /// <summary>This is the rainfall in [mm] at the specified time of recording.</summary>
+        [JsonPropertyName("rainfall")]
+        public int? Rainfall { get; set; }
+
+        /// <summary>This is the dewpoint temperature in degrees celsius at the specified time of recording.</summary>
+        [JsonPropertyName("dewPoint")]
+        public float? DewPoint { get; set; }
+
+        /// <summary>This is the wet bulb temperature in degrees celsius at the specified time of recording.</summary>
+        [JsonPropertyName("wetBulb")]
+        public float? WetBulb { get; set; }
+
+        /// <summary>wind</summary>
+        [JsonPropertyName("wind")]
+        public List<JsonElement?> Wind { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationsLatestDataResponse"/>.
+    /// Response for Get Weather Stations 15min Summary
     /// </summary>
-    public static GetStationsLatestDataResponse GetStationsLatestDataResponse(
-        ApiMetadataModel metadata = default,
-        List<StationLatestDataModel> collection = default)
+    public class MultiStationSummarySchemaModel
     {
-        return new GetStationsLatestDataResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<JsonElement?> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="StationLatestDataModel"/>.
+    /// Response for Get Weather Stations 15min Summary Timeseries
     /// </summary>
-    public static StationLatestDataModel StationLatestDataModel(
-        string stationCode = default,
-        string stationName = default,
-        string dateTime = default,
-        float? airTemperature = default,
-        float? airTemperatureMinLast24Hrs = default,
-        float? airTemperatureMaxLast24Hrs = default,
-        float? apparentTemperature = default,
-        string barometricPressure = default,
-        float? relativeHumidity = default,
-        float? soilTemperature = default,
-        float? dewPoint = default,
-        float? deltaT = default,
-        float? wetBulb = default,
-        string sprayingConditions = default,
-        float? solarExposure = default,
-        int? solarIrradiance = default,
-        List<JsonElement?> wind = default,
-        float? etoShortCrop = default,
-        float? etoTallCrop = default,
-        float? etoShortCropTo3PM = default,
-        float? etoTallCropTo3PM = default,
-        int? rainfallSince9AM = default,
-        int? rainfallTo3PM = default,
-        float? panEvaporation = default,
-        float? panEvaporation12AM = default,
-        float? panEvaporationTo3PM = default,
-        JsonElement? erosionConditionSince12AM = default,
-        JsonElement? frostConditionSince9AM = default,
-        JsonElement? heatConditionSince12AM = default,
-        float? batteryVoltage = default,
-        JsonElement? errors = default)
+    public class StationTimeSeriesSchemaModel
     {
-        return new StationLatestDataModel
-        {
-            StationCode = stationCode,
-            StationName = stationName,
-            DateTime = dateTime,
-            AirTemperature = airTemperature,
-            AirTemperatureMinLast24Hrs = airTemperatureMinLast24Hrs,
-            AirTemperatureMaxLast24Hrs = airTemperatureMaxLast24Hrs,
-            ApparentTemperature = apparentTemperature,
-            BarometricPressure = barometricPressure,
-            RelativeHumidity = relativeHumidity,
-            SoilTemperature = soilTemperature,
-            DewPoint = dewPoint,
-            DeltaT = deltaT,
-            WetBulb = wetBulb,
-            SprayingConditions = sprayingConditions,
-            SolarExposure = solarExposure,
-            SolarIrradiance = solarIrradiance,
-            Wind = wind,
-            EtoShortCrop = etoShortCrop,
-            EtoTallCrop = etoTallCrop,
-            EtoShortCropTo3PM = etoShortCropTo3PM,
-            EtoTallCropTo3PM = etoTallCropTo3PM,
-            RainfallSince9AM = rainfallSince9AM,
-            RainfallTo3PM = rainfallTo3PM,
-            PanEvaporation = panEvaporation,
-            PanEvaporation12AM = panEvaporation12AM,
-            PanEvaporationTo3PM = panEvaporationTo3PM,
-            ErosionConditionSince12AM = erosionConditionSince12AM,
-            FrostConditionSince9AM = frostConditionSince9AM,
-            HeatConditionSince12AM = heatConditionSince12AM,
-            BatteryVoltage = batteryVoltage,
-            Errors = errors,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<StationTimeSeriesModel> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationBulletinsResponse"/>.
+    /// Item in collection
     /// </summary>
-    public static GetStationBulletinsResponse GetStationBulletinsResponse(
-        ApiMetadataModel metadata = default,
-        StationBulletinsModel data = default)
+    public class StationTimeSeriesModel
     {
-        return new GetStationBulletinsResponse
-        {
-            Metadata = metadata,
-            Data = data,
-        };
+        /// <summary>The unique identifier for a station. Case sensitive.</summary>
+        [JsonPropertyName("stationCode")]
+        public string StationCode { get; set; }
+
+        /// <summary>The human readable name of the weather station.</summary>
+        [JsonPropertyName("stationName")]
+        public string StationName { get; set; }
+
+        /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("panEvaporation")]
+        public List<JsonElement?> PanEvaporation { get; set; }
+
+        /// <summary>The accumulated richardson chill units. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("richardsonUnits")]
+        public List<JsonElement?> RichardsonUnits { get; set; }
+
+        /// <summary>The number of hours that were measured below 7.2 degrees celsius [°C] . In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("chillHours")]
+        public List<JsonElement?> ChillHours { get; set; }
+
+        /// <summary>The solar exposure for the period in kilojoules per square meters [kJ/m2]. In case of a daily summary (interval = &apos;daily&apos;), this value is the solar exposure observed in the 24 hours from 12 am (midnight) on the specified day.</summary>
+        [JsonPropertyName("solarExposure")]
+        public List<JsonElement?> SolarExposure { get; set; }
+
+        /// <summary>The total rainfall for the period in millimeters [mm]. In case of a daily summary (interval = &apos;daily&apos;), this value is the total rainfall observed in the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("rainfall")]
+        public List<JsonElement?> Rainfall { get; set; }
+
+        /// <summary>Number of errors within the specified period.</summary>
+        [JsonPropertyName("errors")]
+        public List<JsonElement?> Errors { get; set; }
+
+        /// <summary>The calendar based time-period of the specified interval. For monthly and yearly intervals, standard calendar periods are used for the period bounds rather than the actual summary periods. Please note the actual summary period for monthly and yearly are based on daily summaries, so accordingly the corresponding measurements that are offset from midnight will start at 9am the day before the period or finish at 9am the day after the period.</summary>
+        [JsonPropertyName("period")]
+        public JsonElement? Period { get; set; }
+
+        /// <summary>The observed air temperature in degrees celsius.</summary>
+        [JsonPropertyName("airTemperature")]
+        public JsonElement? AirTemperature { get; set; }
+
+        /// <summary>The apparent (&apos;feels like&apos;) air temperature in degrees celsius.</summary>
+        [JsonPropertyName("apparentAirTemperature")]
+        public JsonElement? ApparentAirTemperature { get; set; }
+
+        /// <summary>The observed relative humidity percentage [%].</summary>
+        [JsonPropertyName("relativeHumidity")]
+        public JsonElement? RelativeHumidity { get; set; }
+
+        /// <summary>The dewpoint observed within the period in degrees celsius.</summary>
+        [JsonPropertyName("dewPoint")]
+        public JsonElement? DewPoint { get; set; }
+
+        /// <summary></summary>
+        [JsonPropertyName("evapotranspiration")]
+        public JsonElement? Evapotranspiration { get; set; }
+
+        /// <summary>Erosion Condition</summary>
+        [JsonPropertyName("erosionCondition")]
+        public JsonElement? ErosionCondition { get; set; }
+
+        /// <summary>The soil temperature observed at 4 cm depth within the period in degrees celsius.</summary>
+        [JsonPropertyName("soilTemperature")]
+        public JsonElement? SoilTemperature { get; set; }
+
+        /// <summary>The deltaT observed within the period in degrees celsius [°C].</summary>
+        [JsonPropertyName("deltaT")]
+        public JsonElement? DeltaT { get; set; }
+
+        /// <summary>The wet bulb temperature observed within the period in degrees celsius [°C].</summary>
+        [JsonPropertyName("wetBulb")]
+        public JsonElement? WetBulb { get; set; }
+
+        /// <summary>The wind observations of one or more wind sensors at various heights.</summary>
+        [JsonPropertyName("wind")]
+        public List<JsonElement?> Wind { get; set; }
+
+        /// <summary>The barometric pressure observed within the period in hectopascals [hPa]</summary>
+        [JsonPropertyName("barometricPressure")]
+        public JsonElement? BarometricPressure { get; set; }
+
+        /// <summary></summary>
+        [JsonPropertyName("frostCondition")]
+        public JsonElement? FrostCondition { get; set; }
+
+        /// <summary></summary>
+        [JsonPropertyName("heatCondition")]
+        public JsonElement? HeatCondition { get; set; }
+
+        /// <summary></summary>
+        [JsonPropertyName("battery")]
+        public JsonElement? Battery { get; set; }
+
+        /// <summary></summary>
+        [JsonPropertyName("observations")]
+        public JsonElement? Observations { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationLatestDataResponse"/>.
+    /// Response for Get Single Weather Station 15min Summary
     /// </summary>
-    public static GetStationLatestDataResponse GetStationLatestDataResponse(
-        ApiMetadataModel metadata = default,
-        StationLatestDataModel data = default)
+    public class SingleStationSummarySchemaModel
     {
-        return new GetStationLatestDataResponse
-        {
-            Metadata = metadata,
-            Data = data,
-        };
+        /// <summary>metadata</summary>
+        [JsonPropertyName("metadata")]
+        public ApiMetadataModel Metadata { get; set; }
+
+        /// <summary>data</summary>
+        [JsonPropertyName("data")]
+        public JsonElement? Data { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="GetStationMinuteDataResponse"/>.
+    /// Response for Get Weather Stations for Lookup
     /// </summary>
-    public static GetStationMinuteDataResponse GetStationMinuteDataResponse(
-        ApiMetadataModel metadata = default,
-        List<SingleStationDataModel> collection = default)
+    public class GetStationsMinimalResponse
     {
-        return new GetStationMinuteDataResponse
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
+        /// <summary>collection</summary>
+        [JsonPropertyName("collection")]
+        public List<JsonElement?> Collection { get; set; }
     }
 
     /// <summary>
-    /// Creates a new instance of <see cref="SingleStationDataModel"/>.
+    /// summaries
     /// </summary>
-    public static SingleStationDataModel SingleStationDataModel(
-        string dateTime = default,
-        float? airTemperature = default,
-        float? relativeHumidity = default,
-        float? soilTemperature = default,
-        int? solarIrradiance = default,
-        int? rainfall = default,
-        float? dewPoint = default,
-        float? wetBulb = default,
-        List<JsonElement?> wind = default)
+    public class StationSummaryModel
     {
-        return new SingleStationDataModel
-        {
-            DateTime = dateTime,
-            AirTemperature = airTemperature,
-            RelativeHumidity = relativeHumidity,
-            SoilTemperature = soilTemperature,
-            SolarIrradiance = solarIrradiance,
-            Rainfall = rainfall,
-            DewPoint = dewPoint,
-            WetBulb = wetBulb,
-            Wind = wind,
-        };
+        /// <summary>The time-period of the specified interval.</summary>
+        [JsonPropertyName("period")]
+        public JsonElement? Period { get; set; }
+
+        /// <summary>The observed air temperature in degrees celsius.</summary>
+        [JsonPropertyName("airTemperature")]
+        public JsonElement? AirTemperature { get; set; }
+
+        /// <summary>The apparent (&apos;feels like&apos;) air temperature in degrees celsius.</summary>
+        [JsonPropertyName("apparentAirTemperature")]
+        public JsonElement? ApparentAirTemperature { get; set; }
+
+        /// <summary>The observed relative humidity percentage [%].</summary>
+        [JsonPropertyName("relativeHumidity")]
+        public JsonElement? RelativeHumidity { get; set; }
+
+        /// <summary>The dewpoint observed within the period in degrees celsius.</summary>
+        [JsonPropertyName("dewPoint")]
+        public JsonElement? DewPoint { get; set; }
+
+        /// <summary>Class A pan evaporation value calculated using the Penman-Monteith formulation. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("panEvaporation")]
+        public float? PanEvaporation { get; set; }
+
+        /// <summary>evapotranspiration</summary>
+        [JsonPropertyName("evapotranspiration")]
+        public JsonElement? Evapotranspiration { get; set; }
+
+        /// <summary>The accumulated richardson chill units. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("richardsonUnits")]
+        public float? RichardsonUnits { get; set; }
+
+        /// <summary>The number of hours that were measured below 7.2 degrees celsius. In case of a daily summary (interval = &apos;daily&apos;), this value is based on the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("chillHours")]
+        public int? ChillHours { get; set; }
+
+        /// <summary>The solar exposure for the period in kilojoules per square meters [kJ/m2]. In case of a daily summary (interval = &apos;daily&apos;), this value is the solar exposure observed in the 24 hours from 12 am (midnight) on the specified day.</summary>
+        [JsonPropertyName("solarExposure")]
+        public float? SolarExposure { get; set; }
+
+        /// <summary>The total rainfall for the period in millimeters [mm]. In case of a daily summary (interval = &apos;daily&apos;), this value is the total rainfall observed in the 24 hours to 9 am on the specified day.</summary>
+        [JsonPropertyName("rainfall")]
+        public float? Rainfall { get; set; }
+
+        /// <summary>Erosion Condition</summary>
+        [JsonPropertyName("erosionCondition")]
+        public JsonElement? ErosionCondition { get; set; }
+
+        /// <summary>The soil temperature observed at 4 cm depth within the period in degrees celsius.</summary>
+        [JsonPropertyName("soilTemperature")]
+        public JsonElement? SoilTemperature { get; set; }
+
+        /// <summary>The deltaT observed within the period in degrees celsius</summary>
+        [JsonPropertyName("deltaT")]
+        public JsonElement? DeltaT { get; set; }
+
+        /// <summary>The wet bulb temperature observed within the period in degrees celsius.</summary>
+        [JsonPropertyName("wetBulb")]
+        public JsonElement? WetBulb { get; set; }
+
+        /// <summary>wind</summary>
+        [JsonPropertyName("wind")]
+        public List<JsonElement?> Wind { get; set; }
+
+        /// <summary>barometricPressure</summary>
+        [JsonPropertyName("barometricPressure")]
+        public string BarometricPressure { get; set; }
+
+        /// <summary>Frost Condition</summary>
+        [JsonPropertyName("frostCondition")]
+        public JsonElement? FrostCondition { get; set; }
+
+        /// <summary>Heat Condition</summary>
+        [JsonPropertyName("heatCondition")]
+        public JsonElement? HeatCondition { get; set; }
+
+        /// <summary>Battery</summary>
+        [JsonPropertyName("battery")]
+        public JsonElement? Battery { get; set; }
+
+        /// <summary>Number of errors within the specified period.</summary>
+        [JsonPropertyName("errors")]
+        public int? Errors { get; set; }
     }
+
+    #endregion Types
+
+    #region Model Factory
 
     /// <summary>
-    /// Creates a new instance of <see cref="MultiStationSummarySchemaModel"/>.
+    /// Model factory for creating instances of Dpirdweatherip models.
+    /// Use these factory methods to construct model instances in tests and scenarios
+    /// where output-only properties (with init-only setters) need to be populated.
     /// </summary>
-    public static MultiStationSummarySchemaModel MultiStationSummarySchemaModel(
-        ApiMetadataModel metadata = default,
-        List<JsonElement?> collection = default)
+    public static class DpirdweatheripModelFactory
     {
-        return new MultiStationSummarySchemaModel
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationsResponse"/>.
+        /// </summary>
+        public static GetStationsResponse GetStationsResponse(
+            ApiMetadataModel metadata = default,
+            List<StationModel> collection = default)
         {
-            Metadata = metadata,
-            Collection = collection,
-        };
+            return new GetStationsResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="ApiMetadataModel"/>.
+        /// </summary>
+        public static ApiMetadataModel ApiMetadataModel(
+            int? status = default,
+            List<JsonElement?> links = default,
+            PaginationModel collection = default)
+        {
+            return new ApiMetadataModel
+            {
+                Status = status,
+                Links = links,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="PaginationModel"/>.
+        /// </summary>
+        public static PaginationModel PaginationModel(
+            int? count = default,
+            int? limit = default,
+            int? offset = default,
+            List<JsonElement?> links = default)
+        {
+            return new PaginationModel
+            {
+                Count = count,
+                Limit = limit,
+                Offset = offset,
+                Links = links,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationModel"/>.
+        /// </summary>
+        public static StationModel StationModel(
+            string stationCode = default,
+            string stationName = default,
+            float? latitude = default,
+            float? longitude = default,
+            string owner = default,
+            string ownerCode = default,
+            int? altitude = default,
+            string model = default,
+            JsonElement? capabilities = default,
+            string startDate = default,
+            string endDate = default,
+            bool? online = default,
+            float? probeHeight = default,
+            float? rainGaugeHeight = default,
+            List<int?> windProbeHeights = default,
+            string comments = default,
+            string status = default,
+            string jobNumber = default,
+            List<JsonElement?> links = default)
+        {
+            return new StationModel
+            {
+                StationCode = stationCode,
+                StationName = stationName,
+                Latitude = latitude,
+                Longitude = longitude,
+                Owner = owner,
+                OwnerCode = ownerCode,
+                Altitude = altitude,
+                Model = model,
+                Capabilities = capabilities,
+                StartDate = startDate,
+                EndDate = endDate,
+                Online = online,
+                ProbeHeight = probeHeight,
+                RainGaugeHeight = rainGaugeHeight,
+                WindProbeHeights = windProbeHeights,
+                Comments = comments,
+                Status = status,
+                JobNumber = jobNumber,
+                Links = links,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationsAvailabilityResponse"/>.
+        /// </summary>
+        public static GetStationsAvailabilityResponse GetStationsAvailabilityResponse(
+            ApiMetadataModel metadata = default,
+            List<StationAvailabilitySummaryModel> collection = default)
+        {
+            return new GetStationsAvailabilityResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationAvailabilitySummaryModel"/>.
+        /// </summary>
+        public static StationAvailabilitySummaryModel StationAvailabilitySummaryModel(
+            string stationCode = default,
+            string stationName = default,
+            string dateTime = default,
+            StationAvailabilityModel availability = default,
+            List<JsonElement?> links = default)
+        {
+            return new StationAvailabilitySummaryModel
+            {
+                StationCode = stationCode,
+                StationName = stationName,
+                DateTime = dateTime,
+                Availability = availability,
+                Links = links,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationAvailabilityModel"/>.
+        /// </summary>
+        public static StationAvailabilityModel StationAvailabilityModel(
+            JsonElement? to9AM = default,
+            JsonElement? since9AM = default,
+            JsonElement? since12AM = default,
+            JsonElement? currentHour = default,
+            JsonElement? last24Hours = default,
+            JsonElement? last7Days = default,
+            JsonElement? last14Days = default,
+            JsonElement? monthToDate = default,
+            JsonElement? yearToDate = default,
+            JsonElement? period = default)
+        {
+            return new StationAvailabilityModel
+            {
+                To9AM = to9AM,
+                Since9AM = since9AM,
+                Since12AM = since12AM,
+                CurrentHour = currentHour,
+                Last24Hours = last24Hours,
+                Last7Days = last7Days,
+                Last14Days = last14Days,
+                MonthToDate = monthToDate,
+                YearToDate = yearToDate,
+                Period = period,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationResponse"/>.
+        /// </summary>
+        public static GetStationResponse GetStationResponse(
+            ApiMetadataModel metadata = default,
+            StationModel data = default)
+        {
+            return new GetStationResponse
+            {
+                Metadata = metadata,
+                Data = data,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetWeatherStationAvailabilityResponse"/>.
+        /// </summary>
+        public static GetWeatherStationAvailabilityResponse GetWeatherStationAvailabilityResponse(
+            JsonElement? metadata = default,
+            StationAvailabilitySummaryModel data = default)
+        {
+            return new GetWeatherStationAvailabilityResponse
+            {
+                Metadata = metadata,
+                Data = data,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationsBulletinsResponse"/>.
+        /// </summary>
+        public static GetStationsBulletinsResponse GetStationsBulletinsResponse(
+            ApiMetadataModel metadata = default,
+            List<StationBulletinsModel> collection = default)
+        {
+            return new GetStationsBulletinsResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationBulletinsModel"/>.
+        /// </summary>
+        public static StationBulletinsModel StationBulletinsModel(
+            string stationCode = default,
+            string stationName = default,
+            List<JsonElement?> summaries = default)
+        {
+            return new StationBulletinsModel
+            {
+                StationCode = stationCode,
+                StationName = stationName,
+                Summaries = summaries,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetWeatherStationsRainfallResponse"/>.
+        /// </summary>
+        public static GetWeatherStationsRainfallResponse GetWeatherStationsRainfallResponse(
+            ApiMetadataModel metadata = default,
+            List<StationRainfallModel> collection = default)
+        {
+            return new GetWeatherStationsRainfallResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationRainfallModel"/>.
+        /// </summary>
+        public static StationRainfallModel StationRainfallModel(
+            string stationCode = default,
+            string stationName = default,
+            float? latitude = default,
+            float? longitude = default,
+            string dateTime = default,
+            JsonElement? rainfall = default,
+            List<JsonElement?> links = default)
+        {
+            return new StationRainfallModel
+            {
+                StationCode = stationCode,
+                StationName = stationName,
+                Latitude = latitude,
+                Longitude = longitude,
+                DateTime = dateTime,
+                Rainfall = rainfall,
+                Links = links,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetWeatherStationRainfallResponse"/>.
+        /// </summary>
+        public static GetWeatherStationRainfallResponse GetWeatherStationRainfallResponse(
+            ApiMetadataModel metadata = default,
+            List<StationRainfallModel> collection = default)
+        {
+            return new GetWeatherStationRainfallResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationsExtremeConditionsResponse"/>.
+        /// </summary>
+        public static GetStationsExtremeConditionsResponse GetStationsExtremeConditionsResponse(
+            ApiMetadataModel metadata = default,
+            List<JsonElement?> collection = default)
+        {
+            return new GetStationsExtremeConditionsResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationsExtremeEventsResponse"/>.
+        /// </summary>
+        public static GetStationsExtremeEventsResponse GetStationsExtremeEventsResponse(
+            ApiMetadataModel metadata = default,
+            StationExtremeEventModel data = default)
+        {
+            return new GetStationsExtremeEventsResponse
+            {
+                Metadata = metadata,
+                Data = data,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationExtremeEventModel"/>.
+        /// </summary>
+        public static StationExtremeEventModel StationExtremeEventModel(
+            string interval = default,
+            List<JsonElement?> stations = default)
+        {
+            return new StationExtremeEventModel
+            {
+                Interval = interval,
+                Stations = stations,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationsLatestDataResponse"/>.
+        /// </summary>
+        public static GetStationsLatestDataResponse GetStationsLatestDataResponse(
+            ApiMetadataModel metadata = default,
+            List<StationLatestDataModel> collection = default)
+        {
+            return new GetStationsLatestDataResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationLatestDataModel"/>.
+        /// </summary>
+        public static StationLatestDataModel StationLatestDataModel(
+            string stationCode = default,
+            string stationName = default,
+            string dateTime = default,
+            float? airTemperature = default,
+            float? airTemperatureMinLast24Hrs = default,
+            float? airTemperatureMaxLast24Hrs = default,
+            float? apparentTemperature = default,
+            string barometricPressure = default,
+            float? relativeHumidity = default,
+            float? soilTemperature = default,
+            float? dewPoint = default,
+            float? deltaT = default,
+            float? wetBulb = default,
+            string sprayingConditions = default,
+            float? solarExposure = default,
+            int? solarIrradiance = default,
+            List<JsonElement?> wind = default,
+            float? etoShortCrop = default,
+            float? etoTallCrop = default,
+            float? etoShortCropTo3PM = default,
+            float? etoTallCropTo3PM = default,
+            int? rainfallSince9AM = default,
+            int? rainfallTo3PM = default,
+            float? panEvaporation = default,
+            float? panEvaporation12AM = default,
+            float? panEvaporationTo3PM = default,
+            JsonElement? erosionConditionSince12AM = default,
+            JsonElement? frostConditionSince9AM = default,
+            JsonElement? heatConditionSince12AM = default,
+            float? batteryVoltage = default,
+            JsonElement? errors = default)
+        {
+            return new StationLatestDataModel
+            {
+                StationCode = stationCode,
+                StationName = stationName,
+                DateTime = dateTime,
+                AirTemperature = airTemperature,
+                AirTemperatureMinLast24Hrs = airTemperatureMinLast24Hrs,
+                AirTemperatureMaxLast24Hrs = airTemperatureMaxLast24Hrs,
+                ApparentTemperature = apparentTemperature,
+                BarometricPressure = barometricPressure,
+                RelativeHumidity = relativeHumidity,
+                SoilTemperature = soilTemperature,
+                DewPoint = dewPoint,
+                DeltaT = deltaT,
+                WetBulb = wetBulb,
+                SprayingConditions = sprayingConditions,
+                SolarExposure = solarExposure,
+                SolarIrradiance = solarIrradiance,
+                Wind = wind,
+                EtoShortCrop = etoShortCrop,
+                EtoTallCrop = etoTallCrop,
+                EtoShortCropTo3PM = etoShortCropTo3PM,
+                EtoTallCropTo3PM = etoTallCropTo3PM,
+                RainfallSince9AM = rainfallSince9AM,
+                RainfallTo3PM = rainfallTo3PM,
+                PanEvaporation = panEvaporation,
+                PanEvaporation12AM = panEvaporation12AM,
+                PanEvaporationTo3PM = panEvaporationTo3PM,
+                ErosionConditionSince12AM = erosionConditionSince12AM,
+                FrostConditionSince9AM = frostConditionSince9AM,
+                HeatConditionSince12AM = heatConditionSince12AM,
+                BatteryVoltage = batteryVoltage,
+                Errors = errors,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationBulletinsResponse"/>.
+        /// </summary>
+        public static GetStationBulletinsResponse GetStationBulletinsResponse(
+            ApiMetadataModel metadata = default,
+            StationBulletinsModel data = default)
+        {
+            return new GetStationBulletinsResponse
+            {
+                Metadata = metadata,
+                Data = data,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationLatestDataResponse"/>.
+        /// </summary>
+        public static GetStationLatestDataResponse GetStationLatestDataResponse(
+            ApiMetadataModel metadata = default,
+            StationLatestDataModel data = default)
+        {
+            return new GetStationLatestDataResponse
+            {
+                Metadata = metadata,
+                Data = data,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationMinuteDataResponse"/>.
+        /// </summary>
+        public static GetStationMinuteDataResponse GetStationMinuteDataResponse(
+            ApiMetadataModel metadata = default,
+            List<SingleStationDataModel> collection = default)
+        {
+            return new GetStationMinuteDataResponse
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="SingleStationDataModel"/>.
+        /// </summary>
+        public static SingleStationDataModel SingleStationDataModel(
+            string dateTime = default,
+            float? airTemperature = default,
+            float? relativeHumidity = default,
+            float? soilTemperature = default,
+            int? solarIrradiance = default,
+            int? rainfall = default,
+            float? dewPoint = default,
+            float? wetBulb = default,
+            List<JsonElement?> wind = default)
+        {
+            return new SingleStationDataModel
+            {
+                DateTime = dateTime,
+                AirTemperature = airTemperature,
+                RelativeHumidity = relativeHumidity,
+                SoilTemperature = soilTemperature,
+                SolarIrradiance = solarIrradiance,
+                Rainfall = rainfall,
+                DewPoint = dewPoint,
+                WetBulb = wetBulb,
+                Wind = wind,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="MultiStationSummarySchemaModel"/>.
+        /// </summary>
+        public static MultiStationSummarySchemaModel MultiStationSummarySchemaModel(
+            ApiMetadataModel metadata = default,
+            List<JsonElement?> collection = default)
+        {
+            return new MultiStationSummarySchemaModel
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationTimeSeriesSchemaModel"/>.
+        /// </summary>
+        public static StationTimeSeriesSchemaModel StationTimeSeriesSchemaModel(
+            ApiMetadataModel metadata = default,
+            List<StationTimeSeriesModel> collection = default)
+        {
+            return new StationTimeSeriesSchemaModel
+            {
+                Metadata = metadata,
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationTimeSeriesModel"/>.
+        /// </summary>
+        public static StationTimeSeriesModel StationTimeSeriesModel(
+            string stationCode = default,
+            string stationName = default,
+            List<JsonElement?> panEvaporation = default,
+            List<JsonElement?> richardsonUnits = default,
+            List<JsonElement?> chillHours = default,
+            List<JsonElement?> solarExposure = default,
+            List<JsonElement?> rainfall = default,
+            List<JsonElement?> errors = default,
+            JsonElement? period = default,
+            JsonElement? airTemperature = default,
+            JsonElement? apparentAirTemperature = default,
+            JsonElement? relativeHumidity = default,
+            JsonElement? dewPoint = default,
+            JsonElement? evapotranspiration = default,
+            JsonElement? erosionCondition = default,
+            JsonElement? soilTemperature = default,
+            JsonElement? deltaT = default,
+            JsonElement? wetBulb = default,
+            List<JsonElement?> wind = default,
+            JsonElement? barometricPressure = default,
+            JsonElement? frostCondition = default,
+            JsonElement? heatCondition = default,
+            JsonElement? battery = default,
+            JsonElement? observations = default)
+        {
+            return new StationTimeSeriesModel
+            {
+                StationCode = stationCode,
+                StationName = stationName,
+                PanEvaporation = panEvaporation,
+                RichardsonUnits = richardsonUnits,
+                ChillHours = chillHours,
+                SolarExposure = solarExposure,
+                Rainfall = rainfall,
+                Errors = errors,
+                Period = period,
+                AirTemperature = airTemperature,
+                ApparentAirTemperature = apparentAirTemperature,
+                RelativeHumidity = relativeHumidity,
+                DewPoint = dewPoint,
+                Evapotranspiration = evapotranspiration,
+                ErosionCondition = erosionCondition,
+                SoilTemperature = soilTemperature,
+                DeltaT = deltaT,
+                WetBulb = wetBulb,
+                Wind = wind,
+                BarometricPressure = barometricPressure,
+                FrostCondition = frostCondition,
+                HeatCondition = heatCondition,
+                Battery = battery,
+                Observations = observations,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="SingleStationSummarySchemaModel"/>.
+        /// </summary>
+        public static SingleStationSummarySchemaModel SingleStationSummarySchemaModel(
+            ApiMetadataModel metadata = default,
+            JsonElement? data = default)
+        {
+            return new SingleStationSummarySchemaModel
+            {
+                Metadata = metadata,
+                Data = data,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="GetStationsMinimalResponse"/>.
+        /// </summary>
+        public static GetStationsMinimalResponse GetStationsMinimalResponse(
+            List<JsonElement?> collection = default)
+        {
+            return new GetStationsMinimalResponse
+            {
+                Collection = collection,
+            };
+        }
+
+        /// <summary>
+        /// Creates a new instance of <see cref="StationSummaryModel"/>.
+        /// </summary>
+        public static StationSummaryModel StationSummaryModel(
+            JsonElement? period = default,
+            JsonElement? airTemperature = default,
+            JsonElement? apparentAirTemperature = default,
+            JsonElement? relativeHumidity = default,
+            JsonElement? dewPoint = default,
+            float? panEvaporation = default,
+            JsonElement? evapotranspiration = default,
+            float? richardsonUnits = default,
+            int? chillHours = default,
+            float? solarExposure = default,
+            float? rainfall = default,
+            JsonElement? erosionCondition = default,
+            JsonElement? soilTemperature = default,
+            JsonElement? deltaT = default,
+            JsonElement? wetBulb = default,
+            List<JsonElement?> wind = default,
+            string barometricPressure = default,
+            JsonElement? frostCondition = default,
+            JsonElement? heatCondition = default,
+            JsonElement? battery = default,
+            int? errors = default)
+        {
+            return new StationSummaryModel
+            {
+                Period = period,
+                AirTemperature = airTemperature,
+                ApparentAirTemperature = apparentAirTemperature,
+                RelativeHumidity = relativeHumidity,
+                DewPoint = dewPoint,
+                PanEvaporation = panEvaporation,
+                Evapotranspiration = evapotranspiration,
+                RichardsonUnits = richardsonUnits,
+                ChillHours = chillHours,
+                SolarExposure = solarExposure,
+                Rainfall = rainfall,
+                ErosionCondition = erosionCondition,
+                SoilTemperature = soilTemperature,
+                DeltaT = deltaT,
+                WetBulb = wetBulb,
+                Wind = wind,
+                BarometricPressure = barometricPressure,
+                FrostCondition = frostCondition,
+                HeatCondition = heatCondition,
+                Battery = battery,
+                Errors = errors,
+            };
+        }
     }
 
-    /// <summary>
-    /// Creates a new instance of <see cref="StationTimeSeriesSchemaModel"/>.
-    /// </summary>
-    public static StationTimeSeriesSchemaModel StationTimeSeriesSchemaModel(
-        ApiMetadataModel metadata = default,
-        List<StationTimeSeriesModel> collection = default)
-    {
-        return new StationTimeSeriesSchemaModel
-        {
-            Metadata = metadata,
-            Collection = collection,
-        };
-    }
-
-    /// <summary>
-    /// Creates a new instance of <see cref="StationTimeSeriesModel"/>.
-    /// </summary>
-    public static StationTimeSeriesModel StationTimeSeriesModel(
-        string stationCode = default,
-        string stationName = default,
-        List<JsonElement?> panEvaporation = default,
-        List<JsonElement?> richardsonUnits = default,
-        List<JsonElement?> chillHours = default,
-        List<JsonElement?> solarExposure = default,
-        List<JsonElement?> rainfall = default,
-        List<JsonElement?> errors = default,
-        JsonElement? period = default,
-        JsonElement? airTemperature = default,
-        JsonElement? apparentAirTemperature = default,
-        JsonElement? relativeHumidity = default,
-        JsonElement? dewPoint = default,
-        JsonElement? evapotranspiration = default,
-        JsonElement? erosionCondition = default,
-        JsonElement? soilTemperature = default,
-        JsonElement? deltaT = default,
-        JsonElement? wetBulb = default,
-        List<JsonElement?> wind = default,
-        JsonElement? barometricPressure = default,
-        JsonElement? frostCondition = default,
-        JsonElement? heatCondition = default,
-        JsonElement? battery = default,
-        JsonElement? observations = default)
-    {
-        return new StationTimeSeriesModel
-        {
-            StationCode = stationCode,
-            StationName = stationName,
-            PanEvaporation = panEvaporation,
-            RichardsonUnits = richardsonUnits,
-            ChillHours = chillHours,
-            SolarExposure = solarExposure,
-            Rainfall = rainfall,
-            Errors = errors,
-            Period = period,
-            AirTemperature = airTemperature,
-            ApparentAirTemperature = apparentAirTemperature,
-            RelativeHumidity = relativeHumidity,
-            DewPoint = dewPoint,
-            Evapotranspiration = evapotranspiration,
-            ErosionCondition = erosionCondition,
-            SoilTemperature = soilTemperature,
-            DeltaT = deltaT,
-            WetBulb = wetBulb,
-            Wind = wind,
-            BarometricPressure = barometricPressure,
-            FrostCondition = frostCondition,
-            HeatCondition = heatCondition,
-            Battery = battery,
-            Observations = observations,
-        };
-    }
-
-    /// <summary>
-    /// Creates a new instance of <see cref="SingleStationSummarySchemaModel"/>.
-    /// </summary>
-    public static SingleStationSummarySchemaModel SingleStationSummarySchemaModel(
-        ApiMetadataModel metadata = default,
-        JsonElement? data = default)
-    {
-        return new SingleStationSummarySchemaModel
-        {
-            Metadata = metadata,
-            Data = data,
-        };
-    }
-
-    /// <summary>
-    /// Creates a new instance of <see cref="GetStationsMinimalResponse"/>.
-    /// </summary>
-    public static GetStationsMinimalResponse GetStationsMinimalResponse(
-        List<JsonElement?> collection = default)
-    {
-        return new GetStationsMinimalResponse
-        {
-            Collection = collection,
-        };
-    }
-
-    /// <summary>
-    /// Creates a new instance of <see cref="StationSummaryModel"/>.
-    /// </summary>
-    public static StationSummaryModel StationSummaryModel(
-        JsonElement? period = default,
-        JsonElement? airTemperature = default,
-        JsonElement? apparentAirTemperature = default,
-        JsonElement? relativeHumidity = default,
-        JsonElement? dewPoint = default,
-        float? panEvaporation = default,
-        JsonElement? evapotranspiration = default,
-        float? richardsonUnits = default,
-        int? chillHours = default,
-        float? solarExposure = default,
-        float? rainfall = default,
-        JsonElement? erosionCondition = default,
-        JsonElement? soilTemperature = default,
-        JsonElement? deltaT = default,
-        JsonElement? wetBulb = default,
-        List<JsonElement?> wind = default,
-        string barometricPressure = default,
-        JsonElement? frostCondition = default,
-        JsonElement? heatCondition = default,
-        JsonElement? battery = default,
-        int? errors = default)
-    {
-        return new StationSummaryModel
-        {
-            Period = period,
-            AirTemperature = airTemperature,
-            ApparentAirTemperature = apparentAirTemperature,
-            RelativeHumidity = relativeHumidity,
-            DewPoint = dewPoint,
-            PanEvaporation = panEvaporation,
-            Evapotranspiration = evapotranspiration,
-            RichardsonUnits = richardsonUnits,
-            ChillHours = chillHours,
-            SolarExposure = solarExposure,
-            Rainfall = rainfall,
-            ErosionCondition = erosionCondition,
-            SoilTemperature = soilTemperature,
-            DeltaT = deltaT,
-            WetBulb = wetBulb,
-            Wind = wind,
-            BarometricPressure = barometricPressure,
-            FrostCondition = frostCondition,
-            HeatCondition = heatCondition,
-            Battery = battery,
-            Errors = errors,
-        };
-    }
-}
-
-#endregion Model Factory
+    #endregion Model Factory
 
 }
 

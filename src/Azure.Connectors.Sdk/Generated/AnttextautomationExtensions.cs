@@ -144,246 +144,246 @@ namespace Azure.Connectors.Sdk.Anttextautomation.Models
         /// <summary>Include Ant Text signature</summary>
         [JsonPropertyName("IncludeAntTextSignature")]
         public IncludeAntTextSignature? IncludeAntTextSignature { get; set; }
-}
-
-/// <summary>
-/// Extensible enum for known Importance values.
-/// </summary>
-[JsonConverter(typeof(Importance.ImportanceJsonConverter))]
-public readonly struct Importance : IEquatable<Importance>
-{
-    private readonly string _value;
-
-    /// <summary>
-    /// Initializes a new instance of the <see cref="Importance"/> struct.
-    /// </summary>
-    /// <param name="value">The string value.</param>
-    public Importance(string value) => this._value = value ?? throw new ArgumentNullException(nameof(value));
-
-    /// <summary>High</summary>
-    public static Importance High { get; } = new("High");
-
-    /// <summary>Normal</summary>
-    public static Importance Normal { get; } = new("Normal");
-
-    /// <summary>Low</summary>
-    public static Importance Low { get; } = new("Low");
-
-    /// <summary>Converts a string to <see cref="Importance"/>.</summary>
-    public static implicit operator Importance(string value) => new(value);
-
-    /// <summary>Converts a <see cref="Importance"/> to its string representation.</summary>
-    public static implicit operator string(Importance value) => value.ToString();
-
-    /// <inheritdoc/>
-    public override string ToString() => this._value;
-
-    /// <inheritdoc/>
-    public bool Equals(Importance other) => string.Equals(this._value, other._value, StringComparison.OrdinalIgnoreCase);
-
-    /// <inheritdoc/>
-    public override bool Equals(object obj) => obj is Importance other ? this.Equals(other) : obj is string text && string.Equals(this._value, text, StringComparison.OrdinalIgnoreCase);
-
-    /// <inheritdoc/>
-    public override int GetHashCode() => this._value?.GetHashCode(StringComparison.OrdinalIgnoreCase) ?? 0;
-
-    /// <summary>Equality operator.</summary>
-    public static bool operator ==(Importance left, Importance right) => left.Equals(right);
-
-    /// <summary>Inequality operator.</summary>
-    public static bool operator !=(Importance left, Importance right) => !left.Equals(right);
-
-    internal sealed class ImportanceJsonConverter : JsonConverter<Importance>
-    {
-        public ImportanceJsonConverter() { }
-        public override Importance Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options) => reader.TokenType == JsonTokenType.String ? new(reader.GetString()) : throw new JsonException($"Expected string for Importance, got '{reader.TokenType}'.");
-        public override void Write(Utf8JsonWriter writer, Importance value, JsonSerializerOptions options) => writer.WriteStringValue(value.ToString());
     }
-}
-
-/// <summary>
-/// Extensible enum for known IncludeAntTextSignature values.
-/// </summary>
-[JsonConverter(typeof(IncludeAntTextSignature.IncludeAntTextSignatureJsonConverter))]
-public readonly struct IncludeAntTextSignature : IEquatable<IncludeAntTextSignature>
-{
-    private readonly string _value;
 
     /// <summary>
-    /// Initializes a new instance of the <see cref="IncludeAntTextSignature"/> struct.
+    /// Extensible enum for known Importance values.
     /// </summary>
-    /// <param name="value">The string value.</param>
-    public IncludeAntTextSignature(string value) => this._value = value ?? throw new ArgumentNullException(nameof(value));
-
-    /// <summary>Yes</summary>
-    public static IncludeAntTextSignature Yes { get; } = new("Yes");
-
-    /// <summary>No</summary>
-    public static IncludeAntTextSignature No { get; } = new("No");
-
-    /// <summary>Converts a string to <see cref="IncludeAntTextSignature"/>.</summary>
-    public static implicit operator IncludeAntTextSignature(string value) => new(value);
-
-    /// <summary>Converts a <see cref="IncludeAntTextSignature"/> to its string representation.</summary>
-    public static implicit operator string(IncludeAntTextSignature value) => value.ToString();
-
-    /// <inheritdoc/>
-    public override string ToString() => this._value;
-
-    /// <inheritdoc/>
-    public bool Equals(IncludeAntTextSignature other) => string.Equals(this._value, other._value, StringComparison.OrdinalIgnoreCase);
-
-    /// <inheritdoc/>
-    public override bool Equals(object obj) => obj is IncludeAntTextSignature other ? this.Equals(other) : obj is string text && string.Equals(this._value, text, StringComparison.OrdinalIgnoreCase);
-
-    /// <inheritdoc/>
-    public override int GetHashCode() => this._value?.GetHashCode(StringComparison.OrdinalIgnoreCase) ?? 0;
-
-    /// <summary>Equality operator.</summary>
-    public static bool operator ==(IncludeAntTextSignature left, IncludeAntTextSignature right) => left.Equals(right);
-
-    /// <summary>Inequality operator.</summary>
-    public static bool operator !=(IncludeAntTextSignature left, IncludeAntTextSignature right) => !left.Equals(right);
-
-    internal sealed class IncludeAntTextSignatureJsonConverter : JsonConverter<IncludeAntTextSignature>
+    [JsonConverter(typeof(Importance.ImportanceJsonConverter))]
+    public readonly struct Importance : IEquatable<Importance>
     {
-        public IncludeAntTextSignatureJsonConverter() { }
-        public override IncludeAntTextSignature Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options) => reader.TokenType == JsonTokenType.String ? new(reader.GetString()) : throw new JsonException($"Expected string for IncludeAntTextSignature, got '{reader.TokenType}'.");
-        public override void Write(Utf8JsonWriter writer, IncludeAntTextSignature value, JsonSerializerOptions options) => writer.WriteStringValue(value.ToString());
-    }
-}
+        private readonly string _value;
 
-/// <summary>
-/// Extensible enum for known SaveCopyToSentItems values.
-/// </summary>
-[JsonConverter(typeof(SaveCopyToSentItems.SaveCopyToSentItemsJsonConverter))]
-public readonly struct SaveCopyToSentItems : IEquatable<SaveCopyToSentItems>
-{
-    private readonly string _value;
+        /// <summary>
+        /// Initializes a new instance of the <see cref="Importance"/> struct.
+        /// </summary>
+        /// <param name="value">The string value.</param>
+        public Importance(string value) => this._value = value ?? throw new ArgumentNullException(nameof(value));
 
-    /// <summary>
-    /// Initializes a new instance of the <see cref="SaveCopyToSentItems"/> struct.
-    /// </summary>
-    /// <param name="value">The string value.</param>
-    public SaveCopyToSentItems(string value) => this._value = value ?? throw new ArgumentNullException(nameof(value));
+        /// <summary>High</summary>
+        public static Importance High { get; } = new("High");
 
-    /// <summary>Yes</summary>
-    public static SaveCopyToSentItems Yes { get; } = new("Yes");
+        /// <summary>Normal</summary>
+        public static Importance Normal { get; } = new("Normal");
 
-    /// <summary>No</summary>
-    public static SaveCopyToSentItems No { get; } = new("No");
+        /// <summary>Low</summary>
+        public static Importance Low { get; } = new("Low");
 
-    /// <summary>Converts a string to <see cref="SaveCopyToSentItems"/>.</summary>
-    public static implicit operator SaveCopyToSentItems(string value) => new(value);
+        /// <summary>Converts a string to <see cref="Importance"/>.</summary>
+        public static implicit operator Importance(string value) => new(value);
 
-    /// <summary>Converts a <see cref="SaveCopyToSentItems"/> to its string representation.</summary>
-    public static implicit operator string(SaveCopyToSentItems value) => value.ToString();
+        /// <summary>Converts a <see cref="Importance"/> to its string representation.</summary>
+        public static implicit operator string(Importance value) => value.ToString();
 
-    /// <inheritdoc/>
-    public override string ToString() => this._value;
+        /// <inheritdoc/>
+        public override string ToString() => this._value;
 
-    /// <inheritdoc/>
-    public bool Equals(SaveCopyToSentItems other) => string.Equals(this._value, other._value, StringComparison.OrdinalIgnoreCase);
+        /// <inheritdoc/>
+        public bool Equals(Importance other) => string.Equals(this._value, other._value, StringComparison.OrdinalIgnoreCase);
 
-    /// <inheritdoc/>
-    public override bool Equals(object obj) => obj is SaveCopyToSentItems other ? this.Equals(other) : obj is string text && string.Equals(this._value, text, StringComparison.OrdinalIgnoreCase);
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => obj is Importance other ? this.Equals(other) : obj is string text && string.Equals(this._value, text, StringComparison.OrdinalIgnoreCase);
 
-    /// <inheritdoc/>
-    public override int GetHashCode() => this._value?.GetHashCode(StringComparison.OrdinalIgnoreCase) ?? 0;
+        /// <inheritdoc/>
+        public override int GetHashCode() => this._value?.GetHashCode(StringComparison.OrdinalIgnoreCase) ?? 0;
 
-    /// <summary>Equality operator.</summary>
-    public static bool operator ==(SaveCopyToSentItems left, SaveCopyToSentItems right) => left.Equals(right);
+        /// <summary>Equality operator.</summary>
+        public static bool operator ==(Importance left, Importance right) => left.Equals(right);
 
-    /// <summary>Inequality operator.</summary>
-    public static bool operator !=(SaveCopyToSentItems left, SaveCopyToSentItems right) => !left.Equals(right);
+        /// <summary>Inequality operator.</summary>
+        public static bool operator !=(Importance left, Importance right) => !left.Equals(right);
 
-    internal sealed class SaveCopyToSentItemsJsonConverter : JsonConverter<SaveCopyToSentItems>
-    {
-        public SaveCopyToSentItemsJsonConverter() { }
-        public override SaveCopyToSentItems Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options) => reader.TokenType == JsonTokenType.String ? new(reader.GetString()) : throw new JsonException($"Expected string for SaveCopyToSentItems, got '{reader.TokenType}'.");
-        public override void Write(Utf8JsonWriter writer, SaveCopyToSentItems value, JsonSerializerOptions options) => writer.WriteStringValue(value.ToString());
-    }
-}
-
-#endregion Types
-
-#region Model Factory
-
-/// <summary>
-/// Model factory for creating instances of Anttextautomation models.
-/// Use these factory methods to construct model instances in tests and scenarios
-/// where output-only properties (with init-only setters) need to be populated.
-/// </summary>
-public static class AnttextautomationModelFactory
-{
-    /// <summary>
-    /// Creates a new instance of <see cref="TemplatesPostBodySchema"/>.
-    /// </summary>
-    public static TemplatesPostBodySchema TemplatesPostBodySchema(
-        string emailForAntTextBusiness = default,
-        string antTextBusinessLicenseKey = default,
-        string keyPhraseConfirmation = default,
-        string templateId = default,
-        string to = default,
-        SaveCopyToSentItems? saveCopyToSentItems = default,
-        Importance? importance = default,
-        string flowField1 = default,
-        string flowField2 = default,
-        string flowField3 = default,
-        string flowField4 = default,
-        string flowField5 = default,
-        string flowField6 = default,
-        string flowField7 = default,
-        string flowField8 = default,
-        string flowField9 = default,
-        string flowField10 = default,
-        string flowField11 = default,
-        string flowField12 = default,
-        string flowField13 = default,
-        string flowField14 = default,
-        string flowField15 = default,
-        string flowField16 = default,
-        string flowField17 = default,
-        string flowField18 = default,
-        string flowField19 = default,
-        string flowField20 = default,
-        IncludeAntTextSignature? includeAntTextSignature = default)
-    {
-        return new TemplatesPostBodySchema
+        internal sealed class ImportanceJsonConverter : JsonConverter<Importance>
         {
-            EmailForAntTextBusiness = emailForAntTextBusiness,
-            AntTextBusinessLicenseKey = antTextBusinessLicenseKey,
-            KeyPhraseConfirmation = keyPhraseConfirmation,
-            TemplateId = templateId,
-            To = to,
-            SaveCopyToSentItems = saveCopyToSentItems,
-            Importance = importance,
-            FlowField1 = flowField1,
-            FlowField2 = flowField2,
-            FlowField3 = flowField3,
-            FlowField4 = flowField4,
-            FlowField5 = flowField5,
-            FlowField6 = flowField6,
-            FlowField7 = flowField7,
-            FlowField8 = flowField8,
-            FlowField9 = flowField9,
-            FlowField10 = flowField10,
-            FlowField11 = flowField11,
-            FlowField12 = flowField12,
-            FlowField13 = flowField13,
-            FlowField14 = flowField14,
-            FlowField15 = flowField15,
-            FlowField16 = flowField16,
-            FlowField17 = flowField17,
-            FlowField18 = flowField18,
-            FlowField19 = flowField19,
-            FlowField20 = flowField20,
-            IncludeAntTextSignature = includeAntTextSignature,
-        };
+            public ImportanceJsonConverter() { }
+            public override Importance Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options) => reader.TokenType == JsonTokenType.String ? new(reader.GetString()) : throw new JsonException($"Expected string for Importance, got '{reader.TokenType}'.");
+            public override void Write(Utf8JsonWriter writer, Importance value, JsonSerializerOptions options) => writer.WriteStringValue(value.ToString());
+        }
     }
-}
 
-#endregion Model Factory
+    /// <summary>
+    /// Extensible enum for known IncludeAntTextSignature values.
+    /// </summary>
+    [JsonConverter(typeof(IncludeAntTextSignature.IncludeAntTextSignatureJsonConverter))]
+    public readonly struct IncludeAntTextSignature : IEquatable<IncludeAntTextSignature>
+    {
+        private readonly string _value;
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="IncludeAntTextSignature"/> struct.
+        /// </summary>
+        /// <param name="value">The string value.</param>
+        public IncludeAntTextSignature(string value) => this._value = value ?? throw new ArgumentNullException(nameof(value));
+
+        /// <summary>Yes</summary>
+        public static IncludeAntTextSignature Yes { get; } = new("Yes");
+
+        /// <summary>No</summary>
+        public static IncludeAntTextSignature No { get; } = new("No");
+
+        /// <summary>Converts a string to <see cref="IncludeAntTextSignature"/>.</summary>
+        public static implicit operator IncludeAntTextSignature(string value) => new(value);
+
+        /// <summary>Converts a <see cref="IncludeAntTextSignature"/> to its string representation.</summary>
+        public static implicit operator string(IncludeAntTextSignature value) => value.ToString();
+
+        /// <inheritdoc/>
+        public override string ToString() => this._value;
+
+        /// <inheritdoc/>
+        public bool Equals(IncludeAntTextSignature other) => string.Equals(this._value, other._value, StringComparison.OrdinalIgnoreCase);
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => obj is IncludeAntTextSignature other ? this.Equals(other) : obj is string text && string.Equals(this._value, text, StringComparison.OrdinalIgnoreCase);
+
+        /// <inheritdoc/>
+        public override int GetHashCode() => this._value?.GetHashCode(StringComparison.OrdinalIgnoreCase) ?? 0;
+
+        /// <summary>Equality operator.</summary>
+        public static bool operator ==(IncludeAntTextSignature left, IncludeAntTextSignature right) => left.Equals(right);
+
+        /// <summary>Inequality operator.</summary>
+        public static bool operator !=(IncludeAntTextSignature left, IncludeAntTextSignature right) => !left.Equals(right);
+
+        internal sealed class IncludeAntTextSignatureJsonConverter : JsonConverter<IncludeAntTextSignature>
+        {
+            public IncludeAntTextSignatureJsonConverter() { }
+            public override IncludeAntTextSignature Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options) => reader.TokenType == JsonTokenType.String ? new(reader.GetString()) : throw new JsonException($"Expected string for IncludeAntTextSignature, got '{reader.TokenType}'.");
+            public override void Write(Utf8JsonWriter writer, IncludeAntTextSignature value, JsonSerializerOptions options) => writer.WriteStringValue(value.ToString());
+        }
+    }
+
+    /// <summary>
+    /// Extensible enum for known SaveCopyToSentItems values.
+    /// </summary>
+    [JsonConverter(typeof(SaveCopyToSentItems.SaveCopyToSentItemsJsonConverter))]
+    public readonly struct SaveCopyToSentItems : IEquatable<SaveCopyToSentItems>
+    {
+        private readonly string _value;
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="SaveCopyToSentItems"/> struct.
+        /// </summary>
+        /// <param name="value">The string value.</param>
+        public SaveCopyToSentItems(string value) => this._value = value ?? throw new ArgumentNullException(nameof(value));
+
+        /// <summary>Yes</summary>
+        public static SaveCopyToSentItems Yes { get; } = new("Yes");
+
+        /// <summary>No</summary>
+        public static SaveCopyToSentItems No { get; } = new("No");
+
+        /// <summary>Converts a string to <see cref="SaveCopyToSentItems"/>.</summary>
+        public static implicit operator SaveCopyToSentItems(string value) => new(value);
+
+        /// <summary>Converts a <see cref="SaveCopyToSentItems"/> to its string representation.</summary>
+        public static implicit operator string(SaveCopyToSentItems value) => value.ToString();
+
+        /// <inheritdoc/>
+        public override string ToString() => this._value;
+
+        /// <inheritdoc/>
+        public bool Equals(SaveCopyToSentItems other) => string.Equals(this._value, other._value, StringComparison.OrdinalIgnoreCase);
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => obj is SaveCopyToSentItems other ? this.Equals(other) : obj is string text && string.Equals(this._value, text, StringComparison.OrdinalIgnoreCase);
+
+        /// <inheritdoc/>
+        public override int GetHashCode() => this._value?.GetHashCode(StringComparison.OrdinalIgnoreCase) ?? 0;
+
+        /// <summary>Equality operator.</summary>
+        public static bool operator ==(SaveCopyToSentItems left, SaveCopyToSentItems right) => left.Equals(right);
+
+        /// <summary>Inequality operator.</summary>
+        public static bool operator !=(SaveCopyToSentItems left, SaveCopyToSentItems right) => !left.Equals(right);
+
+        internal sealed class SaveCopyToSentItemsJsonConverter : JsonConverter<SaveCopyToSentItems>
+        {
+            public SaveCopyToSentItemsJsonConverter() { }
+            public override SaveCopyToSentItems Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options) => reader.TokenType == JsonTokenType.String ? new(reader.GetString()) : throw new JsonException($"Expected string for SaveCopyToSentItems, got '{reader.TokenType}'.");
+            public override void Write(Utf8JsonWriter writer, SaveCopyToSentItems value, JsonSerializerOptions options) => writer.WriteStringValue(value.ToString());
+        }
+    }
+
+    #endregion Types
+
+    #region Model Factory
+
+    /// <summary>
+    /// Model factory for creating instances of Anttextautomation models.
+    /// Use these factory methods to construct model instances in tests and scenarios
+    /// where output-only properties (with init-only setters) need to be populated.
+    /// </summary>
+    public static class AnttextautomationModelFactory
+    {
+        /// <summary>
+        /// Creates a new instance of <see cref="TemplatesPostBodySchema"/>.
+        /// </summary>
+        public static TemplatesPostBodySchema TemplatesPostBodySchema(
+            string emailForAntTextBusiness = default,
+            string antTextBusinessLicenseKey = default,
+            string keyPhraseConfirmation = default,
+            string templateId = default,
+            string to = default,
+            SaveCopyToSentItems? saveCopyToSentItems = default,
+            Importance? importance = default,
+            string flowField1 = default,
+            string flowField2 = default,
+            string flowField3 = default,
+            string flowField4 = default,
+            string flowField5 = default,
+            string flowField6 = default,
+            string flowField7 = default,
+            string flowField8 = default,
+            string flowField9 = default,
+            string flowField10 = default,
+            string flowField11 = default,
+            string flowField12 = default,
+            string flowField13 = default,
+            string flowField14 = default,
+            string flowField15 = default,
+            string flowField16 = default,
+            string flowField17 = default,
+            string flowField18 = default,
+            string flowField19 = default,
+            string flowField20 = default,
+            IncludeAntTextSignature? includeAntTextSignature = default)
+        {
+            return new TemplatesPostBodySchema
+            {
+                EmailForAntTextBusiness = emailForAntTextBusiness,
+                AntTextBusinessLicenseKey = antTextBusinessLicenseKey,
+                KeyPhraseConfirmation = keyPhraseConfirmation,
+                TemplateId = templateId,
+                To = to,
+                SaveCopyToSentItems = saveCopyToSentItems,
+                Importance = importance,
+                FlowField1 = flowField1,
+                FlowField2 = flowField2,
+                FlowField3 = flowField3,
+                FlowField4 = flowField4,
+                FlowField5 = flowField5,
+                FlowField6 = flowField6,
+                FlowField7 = flowField7,
+                FlowField8 = flowField8,
+                FlowField9 = flowField9,
+                FlowField10 = flowField10,
+                FlowField11 = flowField11,
+                FlowField12 = flowField12,
+                FlowField13 = flowField13,
+                FlowField14 = flowField14,
+                FlowField15 = flowField15,
+                FlowField16 = flowField16,
+                FlowField17 = flowField17,
+                FlowField18 = flowField18,
+                FlowField19 = flowField19,
+                FlowField20 = flowField20,
+                IncludeAntTextSignature = includeAntTextSignature,
+            };
+        }
+    }
+
+    #endregion Model Factory
 
 }
 
