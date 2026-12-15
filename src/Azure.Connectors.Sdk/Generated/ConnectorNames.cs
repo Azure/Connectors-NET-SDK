@@ -256,6 +256,21 @@ public static class ConnectorNames
     public const string AdoBoards = "adoboards";
 
     /// <summary>
+    /// The <c>adomcpserver</c> connector.
+    /// </summary>
+    public const string AzureDevOpsMcp = "adomcpserver";
+
+    /// <summary>
+    /// The <c>adpemployeeselfservi</c> connector.
+    /// </summary>
+    public const string AdpEmployeeSelfService = "adpemployeeselfservi";
+
+    /// <summary>
+    /// The <c>adpmcp</c> connector.
+    /// </summary>
+    public const string AdpMcp = "adpmcp";
+
+    /// <summary>
     /// The <c>advanceddataoperatio</c> connector.
     /// </summary>
     public const string AdvancedDataOperations = "advanceddataoperatio";
@@ -269,6 +284,11 @@ public static class ConnectorNames
     /// The <c>aexum</c> connector.
     /// </summary>
     public const string Aexum = "aexum";
+
+    /// <summary>
+    /// The <c>affinitymcp</c> connector.
+    /// </summary>
+    public const string AffinityMcp = "affinitymcp";
 
     /// <summary>
     /// The <c>affirmationsip</c> connector.
@@ -301,6 +321,16 @@ public static class ConnectorNames
     public const string AfterShipIndependentPublisher = "aftershipip";
 
     /// <summary>
+    /// The <c>agent365mcpserver</c> connector.
+    /// </summary>
+    public const string Agent365McpServer = "agent365mcpserver";
+
+    /// <summary>
+    /// The <c>agentsdk</c> connector.
+    /// </summary>
+    public const string AgentSdk = "agentsdk";
+
+    /// <summary>
     /// The <c>agilepointnx</c> connector.
     /// </summary>
     public const string AgilePointNX = "agilepointnx";
@@ -319,6 +349,11 @@ public static class ConnectorNames
     /// The <c>aheadintranet</c> connector.
     /// </summary>
     public const string AheadIntranet = "aheadintranet";
+
+    /// <summary>
+    /// The <c>ahrefsmcp</c> connector.
+    /// </summary>
+    public const string Ahrefs = "ahrefsmcp";
 
     /// <summary>
     /// The <c>aiforged</c> connector.
@@ -359,6 +394,16 @@ public static class ConnectorNames
     /// The <c>airtable</c> connector.
     /// </summary>
     public const string AirtableIndependentPublisherDeprecated = "airtable";
+
+    /// <summary>
+    /// The <c>aiteamsmaestro</c> connector.
+    /// </summary>
+    public const string AITeamsMaestro = "aiteamsmaestro";
+
+    /// <summary>
+    /// The <c>akeylesssecretsmanag</c> connector.
+    /// </summary>
+    public const string AkeylessSecretsManager = "akeylesssecretsmanag";
 
     /// <summary>
     /// The <c>alchemy</c> connector.
@@ -446,6 +491,31 @@ public static class ConnectorNames
     public const string AmeeOpenBusinessIndependentPublisher = "ameeopenbusinessip";
 
     /// <summary>
+    /// The <c>ancoremateautomation</c> connector.
+    /// </summary>
+    public const string AncoreMateAutomations = "ancoremateautomation";
+
+    /// <summary>
+    /// The <c>ancorematecatalog</c> connector.
+    /// </summary>
+    public const string AncoreMateCatalog = "ancorematecatalog";
+
+    /// <summary>
+    /// The <c>ancorematecontent</c> connector.
+    /// </summary>
+    public const string AncoreMateContent = "ancorematecontent";
+
+    /// <summary>
+    /// The <c>ancorematereloads</c> connector.
+    /// </summary>
+    public const string AncoreMateReloads = "ancorematereloads";
+
+    /// <summary>
+    /// The <c>ancorematespacesanda</c> connector.
+    /// </summary>
+    public const string AncoreMateSpacesAndAccess = "ancorematespacesanda";
+
+    /// <summary>
     /// The <c>annatureip</c> connector.
     /// </summary>
     public const string AnnatureIndependentPublisher = "annatureip";
@@ -466,6 +536,11 @@ public static class ConnectorNames
     public const string AnyrunThreatIntelligence = "anyrunthreatintellig";
 
     /// <summary>
+    /// The <c>apify</c> connector.
+    /// </summary>
+    public const string Apify = "apify";
+
+    /// <summary>
     /// The <c>apitemplateip</c> connector.
     /// </summary>
     public const string ApiTemplateIndependentPublisher = "apitemplateip";
@@ -474,6 +549,11 @@ public static class ConnectorNames
     /// The <c>aplaceioip</c> connector.
     /// </summary>
     public const string APlaceIoIndependentPublisher = "aplaceioip";
+
+    /// <summary>
+    /// The <c>apollo</c> connector.
+    /// </summary>
+    public const string Apollo = "apollo";
 
     /// <summary>
     /// The <c>appfigures</c> connector.
@@ -549,6 +629,11 @@ public static class ConnectorNames
     /// The <c>arcgispaas</c> connector.
     /// </summary>
     public const string ArcGisPaaS = "arcgispaas";
+
+    /// <summary>
+    /// The <c>ariabyconvosight</c> connector.
+    /// </summary>
+    public const string AriaByConvosight = "ariabyconvosight";
 
     /// <summary>
     /// The <c>arm</c> connector.
@@ -631,9 +716,19 @@ public static class ConnectorNames
     public const string Dynamics365SalesInsights = "assistantstudiov2";
 
     /// <summary>
+    /// The <c>audioscrape</c> connector.
+    /// </summary>
+    public const string Audioscrape = "audioscrape";
+
+    /// <summary>
     /// The <c>autentiesignaturewor</c> connector.
     /// </summary>
     public const string AutentiESignatureWorkflow = "autentiesignaturewor";
+
+    /// <summary>
+    /// The <c>authbinder</c> connector.
+    /// </summary>
+    public const string AuthBinder = "authbinder";
 
     /// <summary>
     /// The <c>autodeskforgedataexc</c> connector.
@@ -706,6 +801,11 @@ public static class ConnectorNames
     public const string AzureAISearch = "azureaisearch";
 
     /// <summary>
+    /// The <c>azureaisearchfoundryiq</c> connector.
+    /// </summary>
+    public const string AzureFoundryIQ = "azureaisearchfoundryiq";
+
+    /// <summary>
     /// The <c>azureappservice</c> connector.
     /// </summary>
     public const string AzureAppService = "azureappservice";
@@ -766,9 +866,19 @@ public static class ConnectorNames
     public const string AzureLogAnalyticsDataCollector = "azureloganalyticsdatacollector";
 
     /// <summary>
+    /// The <c>azuremaps</c> connector.
+    /// </summary>
+    public const string AzureMaps = "azuremaps";
+
+    /// <summary>
     /// The <c>azuremonitorlogs</c> connector.
     /// </summary>
     public const string AzureMonitorLogs = "azuremonitorlogs";
+
+    /// <summary>
+    /// The <c>azuremonitorlogsingestion</c> connector.
+    /// </summary>
+    public const string AzureMonitorLogsIngestion = "azuremonitorlogsingestion";
 
     /// <summary>
     /// The <c>azuremysql</c> connector.
@@ -816,6 +926,11 @@ public static class ConnectorNames
     public const string BadgrIndependentPublisher = "badgrip";
 
     /// <summary>
+    /// The <c>bastiongpt</c> connector.
+    /// </summary>
+    public const string BastionGpt = "bastiongpt";
+
+    /// <summary>
     /// The <c>bbcnews</c> connector.
     /// </summary>
     public const string BbcNewsIndependentPublisher = "bbcnews";
@@ -841,9 +956,29 @@ public static class ConnectorNames
     public const string ProjectWiseDesignIntegration = "bentley";
 
     /// <summary>
+    /// The <c>bernieportal</c> connector.
+    /// </summary>
+    public const string BerniePortal = "bernieportal";
+
+    /// <summary>
+    /// The <c>bidintelligence</c> connector.
+    /// </summary>
+    public const string BidIntelligence = "bidintelligence";
+
+    /// <summary>
     /// The <c>bigdatacom</c> connector.
     /// </summary>
     public const string BigdataCom = "bigdatacom";
+
+    /// <summary>
+    /// The <c>bigmindmcp</c> connector.
+    /// </summary>
+    public const string Bigmind = "bigmindmcp";
+
+    /// <summary>
+    /// The <c>billconverterbypower</c> connector.
+    /// </summary>
+    public const string BillConverterByPower2Apps = "billconverterbypower";
 
     /// <summary>
     /// The <c>billspls</c> connector.
@@ -971,6 +1106,11 @@ public static class ConnectorNames
     public const string BlackbaudRaisersEdgeNxtLists = "blackbaudlists";
 
     /// <summary>
+    /// The <c>blackbaudmerchantser</c> connector.
+    /// </summary>
+    public const string BlackbaudMerchantServices = "blackbaudmerchantser";
+
+    /// <summary>
     /// The <c>blackbaudprospects</c> connector.
     /// </summary>
     public const string BlackbaudRaisersEdgeNxtProspects = "blackbaudprospects";
@@ -981,6 +1121,11 @@ public static class ConnectorNames
     public const string BlackbaudRaisersEdgeNxt = "blackbaudraisersedge";
 
     /// <summary>
+    /// The <c>blackbaudrenxtimport</c> connector.
+    /// </summary>
+    public const string BlackbaudRenxtImport = "blackbaudrenxtimport";
+
+    /// <summary>
     /// The <c>blackbaudrenxtquery</c> connector.
     /// </summary>
     public const string BlackbaudRenxtQuery = "blackbaudrenxtquery";
@@ -989,6 +1134,11 @@ public static class ConnectorNames
     /// The <c>blackbaudrenxtreport</c> connector.
     /// </summary>
     public const string BlackbaudRenxtReports = "blackbaudrenxtreport";
+
+    /// <summary>
+    /// The <c>blackbaudrenxtvolunt</c> connector.
+    /// </summary>
+    public const string BlackbaudRenxtVolunteer = "blackbaudrenxtvolunt";
 
     /// <summary>
     /// The <c>blackbaudskyaddins</c> connector.
@@ -1016,6 +1166,11 @@ public static class ConnectorNames
     public const string BlueskySocialIndependentPublisher = "blueskysocial";
 
     /// <summary>
+    /// The <c>boardmark</c> connector.
+    /// </summary>
+    public const string BoardMark = "boardmark";
+
+    /// <summary>
     /// The <c>boldsign</c> connector.
     /// </summary>
     public const string BoldSign = "boldsign";
@@ -1041,6 +1196,11 @@ public static class ConnectorNames
     public const string BraveSearchIndependentPublisher = "bravesearch";
 
     /// <summary>
+    /// The <c>briefcase</c> connector.
+    /// </summary>
+    public const string Briefcase = "briefcase";
+
+    /// <summary>
     /// The <c>bttn</c> connector.
     /// </summary>
     public const string Bttn = "bttn";
@@ -1049,6 +1209,11 @@ public static class ConnectorNames
     /// The <c>bttnone</c> connector.
     /// </summary>
     public const string BttnOne = "bttnone";
+
+    /// <summary>
+    /// The <c>bucsanalytics</c> connector.
+    /// </summary>
+    public const string BucsAnalytics = "bucsanalytics";
 
     /// <summary>
     /// The <c>buffer</c> connector.
@@ -1074,6 +1239,16 @@ public static class ConnectorNames
     /// The <c>bureauoflaborstatist</c> connector.
     /// </summary>
     public const string BureauOfLaborStatisticsIndependentPublisher = "bureauoflaborstatist";
+
+    /// <summary>
+    /// The <c>businessmapmcp</c> connector.
+    /// </summary>
+    public const string BusinessmapMcp = "businessmapmcp";
+
+    /// <summary>
+    /// The <c>businessratechecker</c> connector.
+    /// </summary>
+    public const string BusinessRateChecker = "businessratechecker";
 
     /// <summary>
     /// The <c>buymeacoffeeip</c> connector.
@@ -1231,6 +1406,11 @@ public static class ConnectorNames
     public const string CelonisMcpServer = "celonismcpserver";
 
     /// <summary>
+    /// The <c>centralmcp</c> connector.
+    /// </summary>
+    public const string CentralMcp = "centralmcp";
+
+    /// <summary>
     /// The <c>centrical</c> connector.
     /// </summary>
     public const string Centrical = "centrical";
@@ -1244,6 +1424,11 @@ public static class ConnectorNames
     /// The <c>certopus</c> connector.
     /// </summary>
     public const string Certopus = "certopus";
+
+    /// <summary>
+    /// The <c>certyneo</c> connector.
+    /// </summary>
+    public const string Certyneo = "certyneo";
 
     /// <summary>
     /// The <c>chatter</c> connector.
@@ -1271,6 +1456,11 @@ public static class ConnectorNames
     public const string CiscoWebexMeetings = "ciscowebexmeetings";
 
     /// <summary>
+    /// The <c>ciscoworkspaces</c> connector.
+    /// </summary>
+    public const string CiscoWorkspaces = "ciscoworkspaces";
+
+    /// <summary>
     /// The <c>citymapperip</c> connector.
     /// </summary>
     public const string CitymapperIndependentPublisher = "citymapperip";
@@ -1279,6 +1469,16 @@ public static class ConnectorNames
     /// The <c>civicplustransform</c> connector.
     /// </summary>
     public const string CivicPlusTransform = "civicplustransform";
+
+    /// <summary>
+    /// The <c>clarifymcp</c> connector.
+    /// </summary>
+    public const string ClarifyCrm = "clarifymcp";
+
+    /// <summary>
+    /// The <c>classwise</c> connector.
+    /// </summary>
+    public const string ClassWise = "classwise";
 
     /// <summary>
     /// The <c>clearbitip</c> connector.
@@ -1329,6 +1529,11 @@ public static class ConnectorNames
     /// The <c>cloudconvert</c> connector.
     /// </summary>
     public const string CloudConvert = "cloudconvert";
+
+    /// <summary>
+    /// The <c>cloudfactory</c> connector.
+    /// </summary>
+    public const string CloudFactory = "cloudfactory";
 
     /// <summary>
     /// The <c>cloudmersive</c> connector.
@@ -1496,6 +1701,11 @@ public static class ConnectorNames
     public const string MicrosoftDataverse = "commondataservice";
 
     /// <summary>
+    /// The <c>communitycliqagent</c> connector.
+    /// </summary>
+    public const string CommunitycliQAgent = "communitycliqagent";
+
+    /// <summary>
     /// The <c>companieshouseip</c> connector.
     /// </summary>
     public const string CompaniesHouseIndependentPublisher = "companieshouseip";
@@ -1546,6 +1756,26 @@ public static class ConnectorNames
     public const string ContentManagerPowerConnect = "contentmanagerpowerc";
 
     /// <summary>
+    /// The <c>contentsquaremcp</c> connector.
+    /// </summary>
+    public const string Contentsquare = "contentsquaremcp";
+
+    /// <summary>
+    /// The <c>contentunderstanding</c> connector.
+    /// </summary>
+    public const string AzureAIContentUnderstanding = "contentunderstanding";
+
+    /// <summary>
+    /// The <c>contextsmsmcp</c> connector.
+    /// </summary>
+    public const string ContextSmsMcp = "contextsmsmcp";
+
+    /// <summary>
+    /// The <c>continuum</c> connector.
+    /// </summary>
+    public const string Continuum = "continuum";
+
+    /// <summary>
     /// The <c>contosohub</c> connector.
     /// </summary>
     public const string ContosoHub = "contosohub";
@@ -1564,6 +1794,11 @@ public static class ConnectorNames
     /// The <c>convertkitip</c> connector.
     /// </summary>
     public const string ConvertKitIndependentPublisher = "convertkitip";
+
+    /// <summary>
+    /// The <c>convinceiq</c> connector.
+    /// </summary>
+    public const string ConvinceIQ = "convinceiq";
 
     /// <summary>
     /// The <c>copilotforsales</c> connector.
@@ -1596,6 +1831,11 @@ public static class ConnectorNames
     public const string CscCorptax = "corptaxsandbox";
 
     /// <summary>
+    /// The <c>cortellisregulatorymcp</c> connector.
+    /// </summary>
+    public const string CortellisRegulatoryIntel = "cortellisregulatorymcp";
+
+    /// <summary>
     /// The <c>cosmobot</c> connector.
     /// </summary>
     public const string CosmoBot = "cosmobot";
@@ -1609,6 +1849,16 @@ public static class ConnectorNames
     /// The <c>courierip</c> connector.
     /// </summary>
     public const string CourierIndependentPublisher = "courierip";
+
+    /// <summary>
+    /// The <c>courtlistener</c> connector.
+    /// </summary>
+    public const string CourtListenerIndependentPublisher = "courtlistener";
+
+    /// <summary>
+    /// The <c>coveo</c> connector.
+    /// </summary>
+    public const string Coveo = "coveo";
 
     /// <summary>
     /// The <c>covid19jhucsseip</c> connector.
@@ -1661,9 +1911,19 @@ public static class ConnectorNames
     public const string CsvConverterByPower2Apps = "csvconverterbypower2";
 
     /// <summary>
+    /// The <c>ctwo</c> connector.
+    /// </summary>
+    public const string CTwo = "ctwo";
+
+    /// <summary>
     /// The <c>customerinsights</c> connector.
     /// </summary>
     public const string Dynamics365CustomerInsights = "customerinsights";
+
+    /// <summary>
+    /// The <c>customerintelligence</c> connector.
+    /// </summary>
+    public const string CustomerIntelligenceSaifsAI = "customerintelligence";
 
     /// <summary>
     /// The <c>customjs</c> connector.
@@ -1786,6 +2046,11 @@ public static class ConnectorNames
     public const string DataScopeForms = "datascopeforms";
 
     /// <summary>
+    /// The <c>datassentialmcp</c> connector.
+    /// </summary>
+    public const string DatassentialMcp = "datassentialmcp";
+
+    /// <summary>
     /// The <c>dayforcehcm</c> connector.
     /// </summary>
     public const string DayforceHcm = "dayforcehcm";
@@ -1831,6 +2096,16 @@ public static class ConnectorNames
     public const string DeepLipIndependentPublisher = "deeplipip";
 
     /// <summary>
+    /// The <c>deeptree</c> connector.
+    /// </summary>
+    public const string DeepTree = "deeptree";
+
+    /// <summary>
+    /// The <c>defendersoc</c> connector.
+    /// </summary>
+    public const string MicrosoftDefenderSoc = "defendersoc";
+
+    /// <summary>
     /// The <c>delijnip</c> connector.
     /// </summary>
     public const string DeLijnIndependentPublisher = "delijnip";
@@ -1839,6 +2114,16 @@ public static class ConnectorNames
     /// The <c>deliverea</c> connector.
     /// </summary>
     public const string DelivereaIndependentPublisher = "deliverea";
+
+    /// <summary>
+    /// The <c>deltekcostpoint</c> connector.
+    /// </summary>
+    public const string DeltekCostpoint = "deltekcostpoint";
+
+    /// <summary>
+    /// The <c>demandforecasting</c> connector.
+    /// </summary>
+    public const string DemandForecasting = "demandforecasting";
 
     /// <summary>
     /// The <c>desk365</c> connector.
@@ -1976,6 +2261,11 @@ public static class ConnectorNames
     public const string DocumentsCorePack = "documentscorepackapi";
 
     /// <summary>
+    /// The <c>documentscorepackfor</c> connector.
+    /// </summary>
+    public const string DocumentsCorePackForBC = "documentscorepackfor";
+
+    /// <summary>
     /// The <c>documotor</c> connector.
     /// </summary>
     public const string DocuMotor = "documotor";
@@ -1989,6 +2279,11 @@ public static class ConnectorNames
     /// The <c>docusign</c> connector.
     /// </summary>
     public const string Docusign = "docusign";
+
+    /// <summary>
+    /// The <c>docusignmcp</c> connector.
+    /// </summary>
+    public const string DocusignMcp = "docusignmcp";
 
     /// <summary>
     /// The <c>docusignmcpdemo</c> connector.
@@ -2069,6 +2364,11 @@ public static class ConnectorNames
     /// The <c>dropbox</c> connector.
     /// </summary>
     public const string Dropbox = "dropbox";
+
+    /// <summary>
+    /// The <c>dunandbradstreetmcps</c> connector.
+    /// </summary>
+    public const string DunAndBradstreetMcpServer = "dunandbradstreetmcps";
 
     /// <summary>
     /// The <c>durationcalculator</c> connector.
@@ -2236,6 +2536,11 @@ public static class ConnectorNames
     public const string Egnyte = "egnyte";
 
     /// <summary>
+    /// The <c>egnytemcpserver</c> connector.
+    /// </summary>
+    public const string EgnyteMcpServer = "egnytemcpserver";
+
+    /// <summary>
     /// The <c>egoi</c> connector.
     /// </summary>
     public const string EGoi = "egoi";
@@ -2289,6 +2594,11 @@ public static class ConnectorNames
     /// The <c>emojihubip</c> connector.
     /// </summary>
     public const string EmojiHubIndependentPublisher = "emojihubip";
+
+    /// <summary>
+    /// The <c>empiriolabsai</c> connector.
+    /// </summary>
+    public const string EmpirioLabsAI = "empiriolabsai";
 
     /// <summary>
     /// The <c>emtatlasaims</c> connector.
@@ -2371,6 +2681,11 @@ public static class ConnectorNames
     public const string EnlyftMcp = "enlyftmcp";
 
     /// <summary>
+    /// The <c>enosixarnoldcopilotc</c> connector.
+    /// </summary>
+    public const string EnosixArnoldCopilotCowork = "enosixarnoldcopilotc";
+
+    /// <summary>
     /// The <c>entegrations</c> connector.
     /// </summary>
     public const string EntegrationsIo = "entegrations";
@@ -2419,6 +2734,11 @@ public static class ConnectorNames
     /// The <c>eventhubs</c> connector.
     /// </summary>
     public const string EventHubs = "eventhubs";
+
+    /// <summary>
+    /// The <c>eventtia</c> connector.
+    /// </summary>
+    public const string Eventtia = "eventtia";
 
     /// <summary>
     /// The <c>eventtickets</c> connector.
@@ -2641,9 +2961,19 @@ public static class ConnectorNames
     public const string FinraIndependentPublisher = "finra";
 
     /// <summary>
+    /// The <c>firefliesmcp</c> connector.
+    /// </summary>
+    public const string Fireflies = "firefliesmcp";
+
+    /// <summary>
     /// The <c>firetext</c> connector.
     /// </summary>
     public const string FireText = "firetext";
+
+    /// <summary>
+    /// The <c>firmaradar</c> connector.
+    /// </summary>
+    public const string FirmaradarIndependentPublisher = "firmaradar";
 
     /// <summary>
     /// The <c>fiscaldataservice</c> connector.
@@ -2656,9 +2986,19 @@ public static class ConnectorNames
     public const string FishWatchIndependentPublisher = "fishwatchip";
 
     /// <summary>
+    /// The <c>fitbit</c> connector.
+    /// </summary>
+    public const string FitbitIndependentPublisher = "fitbit";
+
+    /// <summary>
     /// The <c>flexe</c> connector.
     /// </summary>
     public const string Flexe = "flexe";
+
+    /// <summary>
+    /// The <c>flexportmcp</c> connector.
+    /// </summary>
+    public const string FlexportMcp = "flexportmcp";
 
     /// <summary>
     /// The <c>flic</c> connector.
@@ -2721,9 +3061,19 @@ public static class ConnectorNames
     public const string AzureAIDocumentIntelligenceFormRecognizer = "formrecognizer";
 
     /// <summary>
+    /// The <c>formspace</c> connector.
+    /// </summary>
+    public const string Formspace = "formspace";
+
+    /// <summary>
     /// The <c>formstackforms</c> connector.
     /// </summary>
     public const string FormstackForms = "formstackforms";
+
+    /// <summary>
+    /// The <c>foxitesign</c> connector.
+    /// </summary>
+    public const string FoxitESign = "foxitesign";
 
     /// <summary>
     /// The <c>fraudlabsproip</c> connector.
@@ -2756,6 +3106,11 @@ public static class ConnectorNames
     public const string Fulcrum = "fulcrum";
 
     /// <summary>
+    /// The <c>fullenrich</c> connector.
+    /// </summary>
+    public const string FullEnrich = "fullenrich";
+
+    /// <summary>
     /// The <c>funtranslationsip</c> connector.
     /// </summary>
     public const string FunTranslationsIndependentPublisher = "funtranslationsip";
@@ -2771,6 +3126,11 @@ public static class ConnectorNames
     public const string GermanFederalParliamentIndependentPublisher = "germanfederalparliament";
 
     /// <summary>
+    /// The <c>gestioo</c> connector.
+    /// </summary>
+    public const string SendToGestioo = "gestioo";
+
+    /// <summary>
     /// The <c>getaccept</c> connector.
     /// </summary>
     public const string GetAccept = "getaccept";
@@ -2779,6 +3139,11 @@ public static class ConnectorNames
     /// The <c>getmyinvoices</c> connector.
     /// </summary>
     public const string GetMyInvoices = "getmyinvoices";
+
+    /// <summary>
+    /// The <c>getwhysmcp</c> connector.
+    /// </summary>
+    public const string GetWhysMcp = "getwhysmcp";
 
     /// <summary>
     /// The <c>gienitsservermcp</c> connector.
@@ -2836,6 +3201,11 @@ public static class ConnectorNames
     public const string GlaassPro = "glaasspro";
 
     /// <summary>
+    /// The <c>globaldatabasecopilo</c> connector.
+    /// </summary>
+    public const string GlobalDatabaseCopilot = "globaldatabasecopilo";
+
+    /// <summary>
     /// The <c>globalexchangerates</c> connector.
     /// </summary>
     public const string GlobalExchangeRates = "globalexchangerates";
@@ -2844,6 +3214,11 @@ public static class ConnectorNames
     /// The <c>globalgivingprojectip</c> connector.
     /// </summary>
     public const string GlobalGivingProjectIndependentPublisher = "globalgivingprojectip";
+
+    /// <summary>
+    /// The <c>globalsourcepartners</c> connector.
+    /// </summary>
+    public const string GlobalSourcePartners = "globalsourcepartners";
 
     /// <summary>
     /// The <c>gmail</c> connector.
@@ -2864,6 +3239,11 @@ public static class ConnectorNames
     /// The <c>goformz</c> connector.
     /// </summary>
     public const string GoFormz = "goformz";
+
+    /// <summary>
+    /// The <c>gong</c> connector.
+    /// </summary>
+    public const string Gong = "gong";
 
     /// <summary>
     /// The <c>googlebigqueryip</c> connector.
@@ -2921,6 +3301,11 @@ public static class ConnectorNames
     public const string GoogleTasks = "googletasks";
 
     /// <summary>
+    /// The <c>goqr</c> connector.
+    /// </summary>
+    public const string GoQRIndependentPublisher = "goqr";
+
+    /// <summary>
     /// The <c>gotomeeting</c> connector.
     /// </summary>
     public const string GoToMeeting = "gotomeeting";
@@ -2941,6 +3326,11 @@ public static class ConnectorNames
     public const string GoveeIndependentPublisher = "govee";
 
     /// <summary>
+    /// The <c>grainmcp</c> connector.
+    /// </summary>
+    public const string Grain = "grainmcp";
+
+    /// <summary>
     /// The <c>gratavid</c> connector.
     /// </summary>
     public const string Gratavid = "gratavid";
@@ -2954,6 +3344,11 @@ public static class ConnectorNames
     /// The <c>gravityformsprofessi</c> connector.
     /// </summary>
     public const string GravityFormsProfessional = "gravityformsprofessi";
+
+    /// <summary>
+    /// The <c>gravitysms</c> connector.
+    /// </summary>
+    public const string GravitySms = "gravitysms";
 
     /// <summary>
     /// The <c>groopit</c> connector.
@@ -2986,6 +3381,11 @@ public static class ConnectorNames
     public const string GsaSiteScanningIndependentPublisher = "gsasitescanning";
 
     /// <summary>
+    /// The <c>gscwizard</c> connector.
+    /// </summary>
+    public const string GscWizard = "gscwizard";
+
+    /// <summary>
     /// The <c>harnesspdfx</c> connector.
     /// </summary>
     public const string HarnessPdfx = "harnesspdfx";
@@ -3016,9 +3416,19 @@ public static class ConnectorNames
     public const string HaveIBeenPwnedIndependentPublisher = "haveibeenpwnedip";
 
     /// <summary>
+    /// The <c>haystack</c> connector.
+    /// </summary>
+    public const string Haystack = "haystack";
+
+    /// <summary>
     /// The <c>hellosign</c> connector.
     /// </summary>
     public const string HelloSign = "hellosign";
+
+    /// <summary>
+    /// The <c>hginsightsmcp</c> connector.
+    /// </summary>
+    public const string HGInsightsConnect = "hginsightsmcp";
 
     /// <summary>
     /// The <c>hhsmediaservices</c> connector.
@@ -3151,6 +3561,11 @@ public static class ConnectorNames
     public const string HubSpotMarketingIndependentPublisher = "hubspotmarketing";
 
     /// <summary>
+    /// The <c>hubspotmarketingv2</c> connector.
+    /// </summary>
+    public const string HubSpotMarketingV2IndependentPublisher = "hubspotmarketingv2";
+
+    /// <summary>
     /// The <c>hubspotsettingsv2</c> connector.
     /// </summary>
     public const string HubSpotSettingsV2IndependentPublisher = "hubspotsettingsv2";
@@ -3246,6 +3661,11 @@ public static class ConnectorNames
     public const string IAConnectWebBrowser = "iaconnectwebbrowser";
 
     /// <summary>
+    /// The <c>iajus</c> connector.
+    /// </summary>
+    public const string Iajus = "iajus";
+
+    /// <summary>
     /// The <c>ibmwatsonassistantip</c> connector.
     /// </summary>
     public const string IbmWatsonAssistantIndependentPublisher = "ibmwatsonassistantip";
@@ -3264,6 +3684,11 @@ public static class ConnectorNames
     /// The <c>iceandfiregotip</c> connector.
     /// </summary>
     public const string IceAndFireGameOfThronesIndependentPublisher = "iceandfiregotip";
+
+    /// <summary>
+    /// The <c>icepanelmcp</c> connector.
+    /// </summary>
+    public const string IcePanelMcp = "icepanelmcp";
 
     /// <summary>
     /// The <c>icm</c> connector.
@@ -3289,6 +3714,11 @@ public static class ConnectorNames
     /// The <c>ifactoproofofdeliver</c> connector.
     /// </summary>
     public const string IFactoProofOfDelivery = "ifactoproofofdeliver";
+
+    /// <summary>
+    /// The <c>iftttmcpserverstream</c> connector.
+    /// </summary>
+    public const string IftttMcpServerStreamable = "iftttmcpserverstream";
 
     /// <summary>
     /// The <c>ilovepdf</c> connector.
@@ -3334,6 +3764,11 @@ public static class ConnectorNames
     /// The <c>imanageworkforadmins</c> connector.
     /// </summary>
     public const string IManageWorkForAdmins = "imanageworkforadmins";
+
+    /// <summary>
+    /// The <c>imanageworkmcp</c> connector.
+    /// </summary>
+    public const string IManageWorkMcp = "imanageworkmcp";
 
     /// <summary>
     /// The <c>imis</c> connector.
@@ -3389,6 +3824,11 @@ public static class ConnectorNames
     /// The <c>industrialappstore</c> connector.
     /// </summary>
     public const string IndustrialAppStore = "industrialappstore";
+
+    /// <summary>
+    /// The <c>ineight</c> connector.
+    /// </summary>
+    public const string InEight = "ineight";
 
     /// <summary>
     /// The <c>influenzandcovid19ip</c> connector.
@@ -3476,6 +3916,11 @@ public static class ConnectorNames
     public const string IntelixIocAnalysisMcp = "intelixiocanalysismc";
 
     /// <summary>
+    /// The <c>intelligo</c> connector.
+    /// </summary>
+    public const string Intelligo = "intelligo";
+
+    /// <summary>
     /// The <c>intellihr</c> connector.
     /// </summary>
     public const string IntelliHR = "intellihr";
@@ -3494,6 +3939,11 @@ public static class ConnectorNames
     /// The <c>intercom</c> connector.
     /// </summary>
     public const string Intercom = "intercom";
+
+    /// <summary>
+    /// The <c>inventoryintelligenc</c> connector.
+    /// </summary>
+    public const string InventoryIntelligence = "inventoryintelligenc";
 
     /// <summary>
     /// The <c>iobeya</c> connector.
@@ -3526,6 +3976,11 @@ public static class ConnectorNames
     public const string IQAirIndependentPublisher = "iqairip";
 
     /// <summary>
+    /// The <c>ironfangrender</c> connector.
+    /// </summary>
+    public const string IronfangRender = "ironfangrender";
+
+    /// <summary>
     /// The <c>isoplanner</c> connector.
     /// </summary>
     public const string IsoPlanner = "isoplanner";
@@ -3539,6 +3994,16 @@ public static class ConnectorNames
     /// The <c>itglue</c> connector.
     /// </summary>
     public const string ITGlueIndependentPublisher = "itglue";
+
+    /// <summary>
+    /// The <c>itoc360</c> connector.
+    /// </summary>
+    public const string Itoc360IndependentPublisher = "itoc360";
+
+    /// <summary>
+    /// The <c>jamieai</c> connector.
+    /// </summary>
+    public const string JamieAI = "jamieai";
 
     /// <summary>
     /// The <c>jasperip</c> connector.
@@ -3616,6 +4081,11 @@ public static class ConnectorNames
     public const string KanbanTool = "kanbantool";
 
     /// <summary>
+    /// The <c>keepersecretsmanager</c> connector.
+    /// </summary>
+    public const string KeeperSecretsManager = "keepersecretsmanager";
+
+    /// <summary>
     /// The <c>keyvault</c> connector.
     /// </summary>
     public const string AzureKeyVault = "keyvault";
@@ -3666,6 +4136,11 @@ public static class ConnectorNames
     public const string KyndrylMainframe = "kyndrylmainframe";
 
     /// <summary>
+    /// The <c>langai</c> connector.
+    /// </summary>
+    public const string LangAi = "langai";
+
+    /// <summary>
     /// The <c>languagequestionansw</c> connector.
     /// </summary>
     public const string LanguageQuestionAnswering = "languagequestionansw";
@@ -3706,6 +4181,21 @@ public static class ConnectorNames
     public const string Lawlift = "lawlift";
 
     /// <summary>
+    /// The <c>lawmatemcpserver</c> connector.
+    /// </summary>
+    public const string LawMateMcpServer = "lawmatemcpserver";
+
+    /// <summary>
+    /// The <c>lawnise</c> connector.
+    /// </summary>
+    public const string Lawnise = "lawnise";
+
+    /// <summary>
+    /// The <c>lawtoolboxmcp</c> connector.
+    /// </summary>
+    public const string LawToolBoxMcp = "lawtoolboxmcp";
+
+    /// <summary>
     /// The <c>lcpicordis</c> connector.
     /// </summary>
     public const string LcpiCordis = "lcpicordis";
@@ -3716,9 +4206,24 @@ public static class ConnectorNames
     public const string LeadDesk = "leaddesk";
 
     /// <summary>
+    /// The <c>leadinfo</c> connector.
+    /// </summary>
+    public const string Leadinfo = "leadinfo";
+
+    /// <summary>
+    /// The <c>leadiqmcp</c> connector.
+    /// </summary>
+    public const string LeadIQMcp = "leadiqmcp";
+
+    /// <summary>
     /// The <c>leadloader</c> connector.
     /// </summary>
     public const string Repfabric = "leadloader";
+
+    /// <summary>
+    /// The <c>leadscorer</c> connector.
+    /// </summary>
+    public const string LeadScorer = "leadscorer";
 
     /// <summary>
     /// The <c>leankit</c> connector.
@@ -3729,6 +4234,11 @@ public static class ConnectorNames
     /// The <c>leapaiip</c> connector.
     /// </summary>
     public const string LeapIndependentPublisher = "leapaiip";
+
+    /// <summary>
+    /// The <c>learn365mcp</c> connector.
+    /// </summary>
+    public const string Learn365Mcp = "learn365mcp";
 
     /// <summary>
     /// The <c>leavedates</c> connector.
@@ -3806,6 +4316,11 @@ public static class ConnectorNames
     public const string LinkedInV2 = "linkedinv2";
 
     /// <summary>
+    /// The <c>linkly</c> connector.
+    /// </summary>
+    public const string Linkly = "linkly";
+
+    /// <summary>
     /// The <c>linkmobility</c> connector.
     /// </summary>
     public const string LinkMobility = "linkmobility";
@@ -3844,6 +4359,21 @@ public static class ConnectorNames
     /// The <c>loginllamaip</c> connector.
     /// </summary>
     public const string LoginLlama = "loginllamaip";
+
+    /// <summary>
+    /// The <c>loopio</c> connector.
+    /// </summary>
+    public const string Loopio = "loopio";
+
+    /// <summary>
+    /// The <c>loopioeu</c> connector.
+    /// </summary>
+    public const string LoopioEU = "loopioeu";
+
+    /// <summary>
+    /// The <c>loopioint01</c> connector.
+    /// </summary>
+    public const string LoopioInt01 = "loopioint01";
 
     /// <summary>
     /// The <c>loripsumip</c> connector.
@@ -3901,6 +4431,11 @@ public static class ConnectorNames
     public const string Mailform = "mailform";
 
     /// <summary>
+    /// The <c>mailgun</c> connector.
+    /// </summary>
+    public const string Mailgun = "mailgun";
+
+    /// <summary>
     /// The <c>mailinatorip</c> connector.
     /// </summary>
     public const string Mailinator = "mailinatorip";
@@ -3914,6 +4449,11 @@ public static class ConnectorNames
     /// The <c>mailparser</c> connector.
     /// </summary>
     public const string MailParser = "mailparser";
+
+    /// <summary>
+    /// The <c>mailrith</c> connector.
+    /// </summary>
+    public const string Mailrith = "mailrith";
 
     /// <summary>
     /// The <c>maintenancerequestox</c> connector.
@@ -3951,9 +4491,19 @@ public static class ConnectorNames
     public const string MarketingContentHub = "marketingcontenthub";
 
     /// <summary>
+    /// The <c>marketingintelligenc</c> connector.
+    /// </summary>
+    public const string MarketingIntelligence = "marketingintelligenc";
+
+    /// <summary>
     /// The <c>marketoma</c> connector.
     /// </summary>
     public const string MarketoMA = "marketoma";
+
+    /// <summary>
+    /// The <c>marksign</c> connector.
+    /// </summary>
+    public const string MarkSign = "marksign";
 
     /// <summary>
     /// The <c>mavimai</c> connector.
@@ -3974,6 +4524,11 @@ public static class ConnectorNames
     /// The <c>maximizercrm</c> connector.
     /// </summary>
     public const string MaximizerCrm = "maximizercrm";
+
+    /// <summary>
+    /// The <c>mcnenotification</c> connector.
+    /// </summary>
+    public const string McneNotification = "mcnenotification";
 
     /// <summary>
     /// The <c>mcphivetintegration</c> connector.
@@ -4029,6 +4584,11 @@ public static class ConnectorNames
     /// The <c>mensagiaip</c> connector.
     /// </summary>
     public const string MensagiaIndependentPublisher = "mensagiaip";
+
+    /// <summary>
+    /// The <c>mentorcliqmcp</c> connector.
+    /// </summary>
+    public const string MentorcliQMcp = "mentorcliqmcp";
 
     /// <summary>
     /// The <c>mergeshuttleservice</c> connector.
@@ -4091,6 +4651,11 @@ public static class ConnectorNames
     public const string MicrosoftSchoolDataSyncV2 = "microsoftschooldatas";
 
     /// <summary>
+    /// The <c>microsoftschooldatasync</c> connector.
+    /// </summary>
+    public const string MicrosoftSchoolDataSync = "microsoftschooldatasync";
+
+    /// <summary>
     /// The <c>microsofttranslatorv</c> connector.
     /// </summary>
     public const string MicrosoftTranslatorV3 = "microsofttranslatorv";
@@ -4099,6 +4664,16 @@ public static class ConnectorNames
     /// The <c>mimeautomationip</c> connector.
     /// </summary>
     public const string MimeAutomationIndependentPublisher = "mimeautomationip";
+
+    /// <summary>
+    /// The <c>miningbridgeintel</c> connector.
+    /// </summary>
+    public const string MiningBridgeIntelligence = "miningbridgeintel";
+
+    /// <summary>
+    /// The <c>minipdf</c> connector.
+    /// </summary>
+    public const string MiniPdfIndependentPublisher = "minipdf";
 
     /// <summary>
     /// The <c>minisouphtmlparser</c> connector.
@@ -4226,6 +4801,11 @@ public static class ConnectorNames
     public const string MQ = "mq";
 
     /// <summary>
+    /// The <c>msdschain</c> connector.
+    /// </summary>
+    public const string MsdsChain = "msdschain";
+
+    /// <summary>
     /// The <c>msgraphgroupsanduser</c> connector.
     /// </summary>
     public const string MSGraphGroupsAndUsers = "msgraphgroupsanduser";
@@ -4254,6 +4834,11 @@ public static class ConnectorNames
     /// The <c>mural</c> connector.
     /// </summary>
     public const string Mural = "mural";
+
+    /// <summary>
+    /// The <c>myacclaro</c> connector.
+    /// </summary>
+    public const string MyAcclaro = "myacclaro";
 
     /// <summary>
     /// The <c>myhospitalsbyaihwip</c> connector.
@@ -4346,6 +4931,11 @@ public static class ConnectorNames
     public const string NederlandseSpoorwegenIndependentPublisher = "nederlandsespoorweip";
 
     /// <summary>
+    /// The <c>neimo</c> connector.
+    /// </summary>
+    public const string Neimo = "neimo";
+
+    /// <summary>
     /// The <c>netdocuments</c> connector.
     /// </summary>
     public const string NetDocuments = "netdocuments";
@@ -4426,6 +5016,11 @@ public static class ConnectorNames
     public const string NitroPdfServices = "nitropdfservices";
 
     /// <summary>
+    /// The <c>nitrosign</c> connector.
+    /// </summary>
+    public const string NitroSign = "nitrosign";
+
+    /// <summary>
     /// The <c>nitrosignenterprisev</c> connector.
     /// </summary>
     public const string NitroSignEnterpriseVerified = "nitrosignenterprisev";
@@ -4434,6 +5029,11 @@ public static class ConnectorNames
     /// The <c>nodefusionportal</c> connector.
     /// </summary>
     public const string NodefusionPortal = "nodefusionportal";
+
+    /// <summary>
+    /// The <c>nomasign</c> connector.
+    /// </summary>
+    public const string NomaSign = "nomasign";
 
     /// <summary>
     /// The <c>nosco</c> connector.
@@ -4449,6 +5049,11 @@ public static class ConnectorNames
     /// The <c>notionip</c> connector.
     /// </summary>
     public const string NotionIndependentPublisher = "notionip";
+
+    /// <summary>
+    /// The <c>novatamcp</c> connector.
+    /// </summary>
+    public const string NovataMcp = "novatamcp";
 
     /// <summary>
     /// The <c>noxtuasubmission</c> connector.
@@ -4646,6 +5251,16 @@ public static class ConnectorNames
     public const string OpenExperience = "openexperience";
 
     /// <summary>
+    /// The <c>openfdadrugip</c> connector.
+    /// </summary>
+    public const string OpenFdaDrugIndependentPublisher = "openfdadrugip";
+
+    /// <summary>
+    /// The <c>openfec</c> connector.
+    /// </summary>
+    public const string OpenFecIndependentPublisher = "openfec";
+
+    /// <summary>
     /// The <c>openlegacyibmias400</c> connector.
     /// </summary>
     public const string OpenLegacyIbmias400 = "openlegacyibmias400";
@@ -4761,6 +5376,11 @@ public static class ConnectorNames
     public const string OutlookCom = "outlook";
 
     /// <summary>
+    /// The <c>outreach</c> connector.
+    /// </summary>
+    public const string Outreach = "outreach";
+
+    /// <summary>
     /// The <c>outreachinsights</c> connector.
     /// </summary>
     public const string OutreachInsights = "outreachinsights";
@@ -4834,6 +5454,21 @@ public static class ConnectorNames
     /// The <c>passageby1passwordma</c> connector.
     /// </summary>
     public const string PassageBy1PasswordManageIndependentPublisher = "passageby1passwordma";
+
+    /// <summary>
+    /// The <c>passimai</c> connector.
+    /// </summary>
+    public const string PassimAI = "passimai";
+
+    /// <summary>
+    /// The <c>patchops</c> connector.
+    /// </summary>
+    public const string PatchOps = "patchops";
+
+    /// <summary>
+    /// The <c>patent</c> connector.
+    /// </summary>
+    public const string Patent = "patent";
 
     /// <summary>
     /// The <c>paylocity</c> connector.
@@ -4936,9 +5571,24 @@ public static class ConnectorNames
     public const string PeltarionAI = "peltarion";
 
     /// <summary>
+    /// The <c>penneosignproduction</c> connector.
+    /// </summary>
+    public const string PenneoSignProduction = "penneosignproduction";
+
+    /// <summary>
+    /// The <c>penneosignsandbox</c> connector.
+    /// </summary>
+    public const string PenneoSignSandbox = "penneosignsandbox";
+
+    /// <summary>
     /// The <c>perfectwiki</c> connector.
     /// </summary>
     public const string PerfectWiki = "perfectwiki";
+
+    /// <summary>
+    /// The <c>perkmcp</c> connector.
+    /// </summary>
+    public const string PerkMcp = "perkmcp";
 
     /// <summary>
     /// The <c>perplexityai</c> connector.
@@ -4959,6 +5609,11 @@ public static class ConnectorNames
     /// The <c>philipshueip</c> connector.
     /// </summary>
     public const string PhilipsHueIndependentPublisher = "philipshueip";
+
+    /// <summary>
+    /// The <c>pilot</c> connector.
+    /// </summary>
+    public const string Senpilot = "pilot";
 
     /// <summary>
     /// The <c>pilotthings</c> connector.
@@ -5026,6 +5681,11 @@ public static class ConnectorNames
     public const string Planner = "planner";
 
     /// <summary>
+    /// The <c>playbookux</c> connector.
+    /// </summary>
+    public const string PlaybookUX = "playbookux";
+
+    /// <summary>
     /// The <c>pling</c> connector.
     /// </summary>
     public const string Pling = "pling";
@@ -5079,6 +5739,11 @@ public static class ConnectorNames
     /// The <c>politemail</c> connector.
     /// </summary>
     public const string PoliteMail = "politemail";
+
+    /// <summary>
+    /// The <c>polydoc</c> connector.
+    /// </summary>
+    public const string PolyDocIndependentPublisher = "polydoc";
 
     /// <summary>
     /// The <c>polygon</c> connector.
@@ -5231,6 +5896,11 @@ public static class ConnectorNames
     public const string UkgprowfmAuthentication = "prowfmauthentication";
 
     /// <summary>
+    /// The <c>public360</c> connector.
+    /// </summary>
+    public const string Public360 = "public360";
+
+    /// <summary>
     /// The <c>puggamifiedengagement</c> connector.
     /// </summary>
     public const string PugGamifiedEngagement = "puggamifiedengagement";
@@ -5251,6 +5921,11 @@ public static class ConnectorNames
     public const string PushoverIndependentPublisher = "pushoverip";
 
     /// <summary>
+    /// The <c>pushtodisplay</c> connector.
+    /// </summary>
+    public const string PushToDisplay = "pushtodisplay";
+
+    /// <summary>
     /// The <c>qdrant</c> connector.
     /// </summary>
     public const string QdrantIndependentPublisher = "qdrant";
@@ -5261,9 +5936,24 @@ public static class ConnectorNames
     public const string QppNextGen = "qppngintegrationhub";
 
     /// <summary>
+    /// The <c>qrstuff</c> connector.
+    /// </summary>
+    public const string QRStuff = "qrstuff";
+
+    /// <summary>
+    /// The <c>quickbaseip</c> connector.
+    /// </summary>
+    public const string QuickbaseIndependentPublisher = "quickbaseip";
+
+    /// <summary>
     /// The <c>quickchartip</c> connector.
     /// </summary>
     public const string QuickChartIndependentPublisher = "quickchartip";
+
+    /// <summary>
+    /// The <c>quire3</c> connector.
+    /// </summary>
+    public const string Quire = "quire3";
 
     /// <summary>
     /// The <c>rainbird</c> connector.
@@ -5306,6 +5996,11 @@ public static class ConnectorNames
     public const string ReadwiseIndependentPublisher = "readwiseip";
 
     /// <summary>
+    /// The <c>realaccretive</c> connector.
+    /// </summary>
+    public const string RealAccretive = "realaccretive";
+
+    /// <summary>
     /// The <c>realfavicongenerator</c> connector.
     /// </summary>
     public const string RealFaviconGeneratorIndependentPublisher = "realfavicongenerator";
@@ -5341,6 +6036,11 @@ public static class ConnectorNames
     public const string RecordedFutureV2 = "recordedfuturev2";
 
     /// <summary>
+    /// The <c>redjudiciallegal</c> connector.
+    /// </summary>
+    public const string RedJudicial = "redjudiciallegal";
+
+    /// <summary>
     /// The <c>redmine</c> connector.
     /// </summary>
     public const string Redmine = "redmine";
@@ -5349,6 +6049,11 @@ public static class ConnectorNames
     /// The <c>redquesmartinvoiceca</c> connector.
     /// </summary>
     public const string Redque = "redquesmartinvoiceca";
+
+    /// <summary>
+    /// The <c>reecopediamcp</c> connector.
+    /// </summary>
+    public const string ReecopediaMcp = "reecopediamcp";
 
     /// <summary>
     /// The <c>reflectip</c> connector.
@@ -5416,6 +6121,11 @@ public static class ConnectorNames
     public const string Requestor = "requestor";
 
     /// <summary>
+    /// The <c>requests</c> connector.
+    /// </summary>
+    public const string RepfabricDataLoader = "requests";
+
+    /// <summary>
     /// The <c>rescocloud</c> connector.
     /// </summary>
     public const string RescoCloud = "rescocloud";
@@ -5436,6 +6146,11 @@ public static class ConnectorNames
     public const string ResendIndependentPublisher = "resendip";
 
     /// <summary>
+    /// The <c>responsivemcp</c> connector.
+    /// </summary>
+    public const string ResponsiveMcp = "responsivemcp";
+
+    /// <summary>
     /// The <c>restcountriesip</c> connector.
     /// </summary>
     public const string RestCountriesIndependentPublisher = "restcountriesip";
@@ -5449,6 +6164,11 @@ public static class ConnectorNames
     /// The <c>revelationhelpdesk</c> connector.
     /// </summary>
     public const string RevelationHelpdesk = "revelationhelpdesk";
+
+    /// <summary>
+    /// The <c>reversa</c> connector.
+    /// </summary>
+    public const string Reversa = "reversa";
 
     /// <summary>
     /// The <c>reversinglabsa1000</c> connector.
@@ -5536,6 +6256,11 @@ public static class ConnectorNames
     public const string IAuditor = "safetyculture";
 
     /// <summary>
+    /// The <c>saifsaimediagenerati</c> connector.
+    /// </summary>
+    public const string SaifsAIMediaGeneration = "saifsaimediagenerati";
+
+    /// <summary>
     /// The <c>salesforce</c> connector.
     /// </summary>
     public const string Salesforce = "salesforce";
@@ -5559,6 +6284,11 @@ public static class ConnectorNames
     /// The <c>sasdecisioning</c> connector.
     /// </summary>
     public const string SasDecisioning = "sasdecisioning";
+
+    /// <summary>
+    /// The <c>savvly</c> connector.
+    /// </summary>
+    public const string Savvly = "savvly";
 
     /// <summary>
     /// The <c>schipholairportip</c> connector.
@@ -5606,6 +6336,11 @@ public static class ConnectorNames
     public const string ScanCloud = "secplugscan";
 
     /// <summary>
+    /// The <c>secretserver</c> connector.
+    /// </summary>
+    public const string SecretServer = "secretserver";
+
+    /// <summary>
     /// The <c>securecodewarrior</c> connector.
     /// </summary>
     public const string SecureCodeWarriorIndependentPublisher = "securecodewarrior";
@@ -5624,6 +6359,11 @@ public static class ConnectorNames
     /// The <c>seebotrunlink</c> connector.
     /// </summary>
     public const string SeeBotRunLink = "seebotrunlink";
+
+    /// <summary>
+    /// The <c>seekout</c> connector.
+    /// </summary>
+    public const string SeekOut = "seekout";
 
     /// <summary>
     /// The <c>seektable</c> connector.
@@ -5666,6 +6406,11 @@ public static class ConnectorNames
     public const string SeismicLivedoc = "seismiclivedoc";
 
     /// <summary>
+    /// The <c>seismicmcp</c> connector.
+    /// </summary>
+    public const string SeismicMcp = "seismicmcp";
+
+    /// <summary>
     /// The <c>seismicplanner</c> connector.
     /// </summary>
     public const string SeismicPlanner = "seismicplanner";
@@ -5701,9 +6446,19 @@ public static class ConnectorNames
     public const string Sendmode = "sendmode";
 
     /// <summary>
+    /// The <c>senenergydatabysherp</c> connector.
+    /// </summary>
+    public const string SenEnergyDataBySherpas = "senenergydatabysherp";
+
+    /// <summary>
     /// The <c>sentinelmcp</c> connector.
     /// </summary>
     public const string MicrosoftSentinelMcp = "sentinelmcp";
+
+    /// <summary>
+    /// The <c>serpapi</c> connector.
+    /// </summary>
+    public const string SerpApi = "serpapi";
 
     /// <summary>
     /// The <c>serverless360</c> connector.
@@ -5726,6 +6481,11 @@ public static class ConnectorNames
     public const string ServiceDeskPlusCloud = "servicedeskpluscloud";
 
     /// <summary>
+    /// The <c>serviceobjects</c> connector.
+    /// </summary>
+    public const string ServiceObjects = "serviceobjects";
+
+    /// <summary>
     /// The <c>serwersms</c> connector.
     /// </summary>
     public const string SerwerSms = "serwersms";
@@ -5746,6 +6506,11 @@ public static class ConnectorNames
     public const string ShadifyIndependentPublisher = "shadifyip";
 
     /// <summary>
+    /// The <c>shapemcp</c> connector.
+    /// </summary>
+    public const string ShapeMcp = "shapemcp";
+
+    /// <summary>
     /// The <c>shareeffect</c> connector.
     /// </summary>
     public const string ShareEffect = "shareeffect";
@@ -5764,6 +6529,11 @@ public static class ConnectorNames
     /// The <c>sherpadigital</c> connector.
     /// </summary>
     public const string SherpaDigital = "sherpadigital";
+
+    /// <summary>
+    /// The <c>sherwebplatformmcpse</c> connector.
+    /// </summary>
+    public const string SherwebPlatformMcpServer = "sherwebplatformmcpse";
 
     /// <summary>
     /// The <c>shieldsioip</c> connector.
@@ -5816,6 +6586,16 @@ public static class ConnectorNames
     public const string ShowcaseWorkshop = "showcaseworkshop";
 
     /// <summary>
+    /// The <c>showpad</c> connector.
+    /// </summary>
+    public const string ShowpadEos = "showpad";
+
+    /// <summary>
+    /// The <c>showpadmcp</c> connector.
+    /// </summary>
+    public const string ShowpadMcp = "showpadmcp";
+
+    /// <summary>
     /// The <c>shrtcodeip</c> connector.
     /// </summary>
     public const string ShrtcodeIndependentPublisher = "shrtcodeip";
@@ -5861,6 +6641,11 @@ public static class ConnectorNames
     public const string DerdackSignl4 = "signl4";
 
     /// <summary>
+    /// The <c>signl4mobilealerting</c> connector.
+    /// </summary>
+    public const string Signl4MobileAlerting = "signl4mobilealerting";
+
+    /// <summary>
     /// The <c>signnow</c> connector.
     /// </summary>
     public const string SignNow = "signnow";
@@ -5901,6 +6686,11 @@ public static class ConnectorNames
     public const string SirvaRelocatingEmployee = "sirvarelocatingemplo";
 
     /// <summary>
+    /// The <c>sitetechnologies</c> connector.
+    /// </summary>
+    public const string SiteTechnologies = "sitetechnologies";
+
+    /// <summary>
     /// The <c>skribblesign</c> connector.
     /// </summary>
     public const string SkribbleSign = "skribblesign";
@@ -5919,6 +6709,11 @@ public static class ConnectorNames
     /// The <c>slascone</c> connector.
     /// </summary>
     public const string Slascone = "slascone";
+
+    /// <summary>
+    /// The <c>slite</c> connector.
+    /// </summary>
+    public const string Slite = "slite";
 
     /// <summary>
     /// The <c>smapone</c> connector.
@@ -5946,9 +6741,29 @@ public static class ConnectorNames
     public const string SmarterDrafter = "smarterdrafter";
 
     /// <summary>
+    /// The <c>smarterdraftermcp</c> connector.
+    /// </summary>
+    public const string SmarterDrafterMcp = "smarterdraftermcp";
+
+    /// <summary>
     /// The <c>smartsheet</c> connector.
     /// </summary>
     public const string Smartsheet = "smartsheet";
+
+    /// <summary>
+    /// The <c>smartsheetau</c> connector.
+    /// </summary>
+    public const string SmartsheetAU = "smartsheetau";
+
+    /// <summary>
+    /// The <c>smartsheeteu</c> connector.
+    /// </summary>
+    public const string SmartsheetEU = "smartsheeteu";
+
+    /// <summary>
+    /// The <c>smartsheetus</c> connector.
+    /// </summary>
+    public const string SmartsheetUS = "smartsheetus";
 
     /// <summary>
     /// The <c>smileback</c> connector.
@@ -5986,6 +6801,16 @@ public static class ConnectorNames
     public const string Smtp = "smtp";
 
     /// <summary>
+    /// The <c>snapforms</c> connector.
+    /// </summary>
+    public const string Snapforms = "snapforms";
+
+    /// <summary>
+    /// The <c>snaplii</c> connector.
+    /// </summary>
+    public const string Snaplii = "snaplii";
+
+    /// <summary>
     /// The <c>snowflakeip</c> connector.
     /// </summary>
     public const string SnowflakeDeprecated = "snowflakeip";
@@ -6006,6 +6831,11 @@ public static class ConnectorNames
     public const string Socialinsider = "socialinsider";
 
     /// <summary>
+    /// The <c>socradarxtimcp</c> connector.
+    /// </summary>
+    public const string SocRadarXtiMcp = "socradarxtimcp";
+
+    /// <summary>
     /// The <c>soft1</c> connector.
     /// </summary>
     public const string Soft1 = "soft1";
@@ -6019,6 +6849,11 @@ public static class ConnectorNames
     /// The <c>softools</c> connector.
     /// </summary>
     public const string Softools = "softools";
+
+    /// <summary>
+    /// The <c>solaredgeip</c> connector.
+    /// </summary>
+    public const string SolarEdgeIndependentPublisher = "solaredgeip";
 
     /// <summary>
     /// The <c>solosign</c> connector.
@@ -6101,6 +6936,16 @@ public static class ConnectorNames
     public const string StabilityAiIndependentPublisher = "stabilityaiip";
 
     /// <summary>
+    /// The <c>stablebaseline</c> connector.
+    /// </summary>
+    public const string StableBaseline = "stablebaseline";
+
+    /// <summary>
+    /// The <c>stackiq</c> connector.
+    /// </summary>
+    public const string StackIQ = "stackiq";
+
+    /// <summary>
     /// The <c>staffbase</c> connector.
     /// </summary>
     public const string Staffbase = "staffbase";
@@ -6126,6 +6971,11 @@ public static class ConnectorNames
     public const string StarWarsIndependentPublisher = "starwarsip";
 
     /// <summary>
+    /// The <c>staychartedaimodeltr</c> connector.
+    /// </summary>
+    public const string StayChartedAIModelTrainer = "staychartedaimodeltr";
+
+    /// <summary>
     /// The <c>stormboard</c> connector.
     /// </summary>
     public const string Stormboard = "stormboard";
@@ -6139,6 +6989,16 @@ public static class ConnectorNames
     /// The <c>strakerverify</c> connector.
     /// </summary>
     public const string StrakerVerify = "strakerverify";
+
+    /// <summary>
+    /// The <c>strategicportfoliomanager</c> connector.
+    /// </summary>
+    public const string NH360PortfolioInsights = "strategicportfoliomanager";
+
+    /// <summary>
+    /// The <c>stratws</c> connector.
+    /// </summary>
+    public const string Stratws = "stratws";
 
     /// <summary>
     /// The <c>stravaip</c> connector.
@@ -6156,9 +7016,19 @@ public static class ConnectorNames
     public const string StudioGhibliIndependentPublisher = "studioghibliip";
 
     /// <summary>
+    /// The <c>successfactorsgatewa</c> connector.
+    /// </summary>
+    public const string SuccessfactorsGatewayIndependentPublisher = "successfactorsgatewa";
+
+    /// <summary>
     /// The <c>sunrisesunsetip</c> connector.
     /// </summary>
     public const string SunriseSunsetIndependentPublisher = "sunrisesunsetip";
+
+    /// <summary>
+    /// The <c>supermcp</c> connector.
+    /// </summary>
+    public const string SuperMcp = "supermcp";
 
     /// <summary>
     /// The <c>supportivekoalaip</c> connector.
@@ -6206,6 +7076,16 @@ public static class ConnectorNames
     public const string SynthesiaIndependentPublisher = "synthesiaip";
 
     /// <summary>
+    /// The <c>syntheticdatagenerat</c> connector.
+    /// </summary>
+    public const string SyntheticDataGenerator = "syntheticdatagenerat";
+
+    /// <summary>
+    /// The <c>sytex</c> connector.
+    /// </summary>
+    public const string Sytex = "sytex";
+
+    /// <summary>
     /// The <c>tabscannerreceiptocr</c> connector.
     /// </summary>
     public const string TabscannerReceiptOcrIndependentPublisher = "tabscannerreceiptocr";
@@ -6214,6 +7094,11 @@ public static class ConnectorNames
     /// The <c>taggunreceiptocrscip</c> connector.
     /// </summary>
     public const string TaggunReceiptOcrScanningIndependentPublisher = "taggunreceiptocrscip";
+
+    /// <summary>
+    /// The <c>tago</c> connector.
+    /// </summary>
+    public const string Tago = "tago";
 
     /// <summary>
     /// The <c>taktikalcore</c> connector.
@@ -6241,6 +7126,11 @@ public static class ConnectorNames
     public const string Taqnyat = "taqnyat";
 
     /// <summary>
+    /// The <c>tastewisemcp</c> connector.
+    /// </summary>
+    public const string Tastewise = "tastewisemcp";
+
+    /// <summary>
     /// The <c>tavily</c> connector.
     /// </summary>
     public const string TavilyIndependentPublisher = "tavily";
@@ -6249,6 +7139,11 @@ public static class ConnectorNames
     /// The <c>tavilymcp</c> connector.
     /// </summary>
     public const string TavilyMcp = "tavilymcp";
+
+    /// <summary>
+    /// The <c>taxgraph</c> connector.
+    /// </summary>
+    public const string TaxGraph = "taxgraph";
 
     /// <summary>
     /// The <c>taxidpro</c> connector.
@@ -6291,6 +7186,11 @@ public static class ConnectorNames
     public const string TegolySign = "tegolysign";
 
     /// <summary>
+    /// The <c>telegrambotip</c> connector.
+    /// </summary>
+    public const string TelegramBotIndependentPublisher = "telegrambotip";
+
+    /// <summary>
     /// The <c>telephonyxtendedsrv</c> connector.
     /// </summary>
     public const string TelephonyXtendedServInterf = "telephonyxtendedsrv";
@@ -6306,9 +7206,19 @@ public static class ConnectorNames
     public const string Templafy = "templafy";
 
     /// <summary>
+    /// The <c>templionix</c> connector.
+    /// </summary>
+    public const string TemplioniX = "templionix";
+
+    /// <summary>
     /// The <c>tendocsdocuments</c> connector.
     /// </summary>
     public const string TendocsDocuments = "tendocsdocuments";
+
+    /// <summary>
+    /// The <c>tenzoai</c> connector.
+    /// </summary>
+    public const string TenzoAI = "tenzoai";
 
     /// <summary>
     /// The <c>teradata</c> connector.
@@ -6339,6 +7249,11 @@ public static class ConnectorNames
     /// The <c>testconnector</c> connector.
     /// </summary>
     public const string TestConnector = "testconnector";
+
+    /// <summary>
+    /// The <c>textminemcp</c> connector.
+    /// </summary>
+    public const string TextMineMcp = "textminemcp";
 
     /// <summary>
     /// The <c>textrequest</c> connector.
@@ -6441,6 +7356,11 @@ public static class ConnectorNames
     public const string Timeghost = "timeghost";
 
     /// <summary>
+    /// The <c>timemachine</c> connector.
+    /// </summary>
+    public const string TimeMachine = "timemachine";
+
+    /// <summary>
     /// The <c>timeneye</c> connector.
     /// </summary>
     public const string Timeneye = "timeneye";
@@ -6496,6 +7416,11 @@ public static class ConnectorNames
     public const string TophhieCloud = "tophhiecloud";
 
     /// <summary>
+    /// The <c>toucantext</c> connector.
+    /// </summary>
+    public const string ToucanText = "toucantext";
+
+    /// <summary>
     /// The <c>touchsmsv2documentat</c> connector.
     /// </summary>
     public const string TouchSms = "touchsmsv2documentat";
@@ -6536,6 +7461,11 @@ public static class ConnectorNames
     public const string Trello = "trello";
 
     /// <summary>
+    /// The <c>trialcommander</c> connector.
+    /// </summary>
+    public const string TrialCommander = "trialcommander";
+
+    /// <summary>
     /// The <c>tribal</c> connector.
     /// </summary>
     public const string TribalPlatform = "tribal";
@@ -6554,6 +7484,11 @@ public static class ConnectorNames
     /// The <c>triggercmd</c> connector.
     /// </summary>
     public const string TriggeRcmd = "triggercmd";
+
+    /// <summary>
+    /// The <c>truedialogmcp</c> connector.
+    /// </summary>
+    public const string TrueDialogMcp = "truedialogmcp";
 
     /// <summary>
     /// The <c>truedialogsms</c> connector.
@@ -6584,6 +7519,11 @@ public static class ConnectorNames
     /// The <c>tuxmailer</c> connector.
     /// </summary>
     public const string TuxMailer = "tuxmailer";
+
+    /// <summary>
+    /// The <c>twelfth</c> connector.
+    /// </summary>
+    public const string Twelfth = "twelfth";
 
     /// <summary>
     /// The <c>twilio</c> connector.
@@ -6761,6 +7701,11 @@ public static class ConnectorNames
     public const string UserVoice = "uservoice";
 
     /// <summary>
+    /// The <c>usgsearthquakehazaip</c> connector.
+    /// </summary>
+    public const string UsgsEarthquakeHazardsIndependentPublisher = "usgsearthquakehazaip";
+
+    /// <summary>
     /// The <c>uspatenttrademarkoff</c> connector.
     /// </summary>
     public const string USPatentTrademarkOfficeIndependentPublisher = "uspatenttrademarkoff";
@@ -6794,6 +7739,11 @@ public static class ConnectorNames
     /// The <c>verified</c> connector.
     /// </summary>
     public const string Verified = "verified";
+
+    /// <summary>
+    /// The <c>veriskuwintelligence</c> connector.
+    /// </summary>
+    public const string VeriskUWIntelligence = "veriskuwintelligence";
 
     /// <summary>
     /// The <c>veteransaffairsfacil</c> connector.
@@ -6841,6 +7791,11 @@ public static class ConnectorNames
     public const string Trovve = "vineforce";
 
     /// <summary>
+    /// The <c>virtproddynoauthdisc</c> connector.
+    /// </summary>
+    public const string YardiVirtuoso = "virtproddynoauthdisc";
+
+    /// <summary>
     /// The <c>virtualdataplatform</c> connector.
     /// </summary>
     public const string VirtualDataPlatform = "virtualdataplatform";
@@ -6886,9 +7841,24 @@ public static class ConnectorNames
     public const string Vonage = "vonage";
 
     /// <summary>
+    /// The <c>voxaide</c> connector.
+    /// </summary>
+    public const string VoxAide = "voxaide";
+
+    /// <summary>
     /// The <c>waaila</c> connector.
     /// </summary>
     public const string Waaila = "waaila";
+
+    /// <summary>
+    /// The <c>wauld</c> connector.
+    /// </summary>
+    public const string Wauld = "wauld";
+
+    /// <summary>
+    /// The <c>wavelength</c> connector.
+    /// </summary>
+    public const string Wavelength = "wavelength";
 
     /// <summary>
     /// The <c>waybackmachineip</c> connector.
@@ -6971,6 +7941,11 @@ public static class ConnectorNames
     public const string WhatsAppIndependentPublisher = "whatsappip";
 
     /// <summary>
+    /// The <c>whoisfreaks</c> connector.
+    /// </summary>
+    public const string WhoisFreaks = "whoisfreaks";
+
+    /// <summary>
     /// The <c>windows365</c> connector.
     /// </summary>
     public const string Windows365 = "windows365";
@@ -6979,6 +7954,11 @@ public static class ConnectorNames
     /// The <c>windsorai</c> connector.
     /// </summary>
     public const string WindsorAi = "windsorai";
+
+    /// <summary>
+    /// The <c>withoutwireinventory</c> connector.
+    /// </summary>
+    public const string WithoutWireInventoryPlatform = "withoutwireinventory";
 
     /// <summary>
     /// The <c>witivio</c> connector.
@@ -7026,6 +8006,11 @@ public static class ConnectorNames
     public const string WorkableIndependentPublisher = "workableip";
 
     /// <summary>
+    /// The <c>workablemcp</c> connector.
+    /// </summary>
+    public const string WorkableMcp = "workablemcp";
+
+    /// <summary>
     /// The <c>workdayhcm</c> connector.
     /// </summary>
     public const string WorkdayHcm = "workdayhcm";
@@ -7036,9 +8021,19 @@ public static class ConnectorNames
     public const string Workday = "workdaysoap";
 
     /// <summary>
+    /// The <c>workfronteventsubscr</c> connector.
+    /// </summary>
+    public const string WorkfrontEventSubscriptionIndependentPublisher = "workfronteventsubscr";
+
+    /// <summary>
     /// The <c>workingdaysip</c> connector.
     /// </summary>
     public const string WorkingDaysIndependentPublisher = "workingdaysip";
+
+    /// <summary>
+    /// The <c>workiqmcp</c> connector.
+    /// </summary>
+    public const string WorkIQMcp = "workiqmcp";
 
     /// <summary>
     /// The <c>workiqonedrive</c> connector.
@@ -7064,6 +8059,11 @@ public static class ConnectorNames
     /// The <c>workpoint365</c> connector.
     /// </summary>
     public const string WorkPoint365 = "workpoint365";
+
+    /// <summary>
+    /// The <c>workpoint365mcp</c> connector.
+    /// </summary>
+    public const string WorkPoint365Mcp = "workpoint365mcp";
 
     /// <summary>
     /// The <c>workspan</c> connector.
@@ -7246,6 +8246,11 @@ public static class ConnectorNames
     public const string Zendesk = "zendesk";
 
     /// <summary>
+    /// The <c>zendeskmcpplugin</c> connector.
+    /// </summary>
+    public const string ZendeskMcpPlugin = "zendeskmcpplugin";
+
+    /// <summary>
     /// The <c>zenkraft</c> connector.
     /// </summary>
     public const string Zenkraft = "zenkraft";
@@ -7266,14 +8271,29 @@ public static class ConnectorNames
     public const string ZohoZeptoMail = "zeptomail";
 
     /// <summary>
+    /// The <c>zeroheight</c> connector.
+    /// </summary>
+    public const string Zeroheight = "zeroheight";
+
+    /// <summary>
     /// The <c>zerotrainaicore</c> connector.
     /// </summary>
     public const string ZeroTrainAICore = "zerotrainaicore";
 
     /// <summary>
+    /// The <c>zetaleap</c> connector.
+    /// </summary>
+    public const string Zetaleap = "zetaleap";
+
+    /// <summary>
     /// The <c>zforms</c> connector.
     /// </summary>
     public const string ZohoForms = "zforms";
+
+    /// <summary>
+    /// The <c>zint</c> connector.
+    /// </summary>
+    public const string Zint = "zint";
 
     /// <summary>
     /// The <c>zippopotamusip</c> connector.
@@ -7294,6 +8314,11 @@ public static class ConnectorNames
     /// The <c>zohoinvoicebasic</c> connector.
     /// </summary>
     public const string ZohoInvoiceBasicIndependentPublisher = "zohoinvoicebasic";
+
+    /// <summary>
+    /// The <c>zohomail</c> connector.
+    /// </summary>
+    public const string ZohoMail = "zohomail";
 
     /// <summary>
     /// The <c>zohosign</c> connector.

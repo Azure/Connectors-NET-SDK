@@ -68,6 +68,7 @@ jobs:
         inputs:
           command: test
           arguments: --no-build -c $(configuration) --collect:"XPlat Code Coverage"
+            --settings "$(Build.SourcesDirectory)/eng/ci/coverage.runsettings"
           projects: $(project)
           publishTestResults: true
           testRunTitle: 'Unit Tests'
