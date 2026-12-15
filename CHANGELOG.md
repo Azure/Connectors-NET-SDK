@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-14
+
 ### Added
 
 - Added 1,439 generated typed clients for publicly documented Logic Apps
@@ -472,7 +474,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - SharePoint connector client (generated)
 - Teams connector client (generated)
 
-[Unreleased]: https://github.com/Azure/Connectors-NET-SDK/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Azure/Connectors-NET-SDK/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/Azure/Connectors-NET-SDK/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Azure/Connectors-NET-SDK/compare/v0.15.0-preview.1...v1.0.0
 [0.15.0-preview.1]: https://github.com/Azure/Connectors-NET-SDK/compare/v0.14.0-preview.1...v0.15.0-preview.1
 [0.14.0-preview.1]: https://github.com/Azure/Connectors-NET-SDK/compare/v0.13.0-preview.1...v0.14.0-preview.1
