@@ -1,5 +1,12 @@
 ## What's Changed
 
+### 1.1.1 (2026-12-18)
+
+#### Fixed
+
+- Shortened the NuGet package release notes to meet NuGet.org's length limit.
+  This package includes the [1.1.0 changes](https://github.com/Azure/Connectors-NET-SDK/blob/v1.1.1/CHANGELOG.md#110---2026-12-14) with no SDK code changes.
+
 ### 1.1.0 (2026-12-14)
 
 #### Added
