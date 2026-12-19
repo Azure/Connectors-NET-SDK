@@ -7,7 +7,7 @@
   -->
 
   <PropertyGroup>
-    <BeforePack>$(BeforePack);GetReleaseNotes;AddTagToReleaseNotes</BeforePack>
+    <BeforePack>$(BeforePack);GetReleaseNotes;AddTagToReleaseNotes;ValidatePackageReleaseNotes</BeforePack>
   </PropertyGroup>
 
   <!-- This target lets us define a release notes file per package. -->
@@ -15,6 +15,8 @@
     Condition="'$(PackageReleaseNotes)' == '' and Exists('$(ReleaseNotesFile)')">
     <PropertyGroup>
       <PackageReleaseNotes>$([System.IO.File]::ReadAllText('$(ReleaseNotesFile)'))</PackageReleaseNotes>
+      <_CurrentReleaseNotes>$([System.Text.RegularExpressions.Regex]::Match('$(PackageReleaseNotes)', `(?ms)\A.*?^### [^\r\n]+\r?\n.*?(?=^### |\z)`).Value)</_CurrentReleaseNotes>
+      <PackageReleaseNotes Condition="'$(_CurrentReleaseNotes)' != ''">$(_CurrentReleaseNotes.Trim())</PackageReleaseNotes>
     </PropertyGroup>
   </Target>
 
@@ -27,6 +29,11 @@
         $(PackageReleaseNotes)
       </PackageReleaseNotes>
     </PropertyGroup>
+  </Target>
+
+  <Target Name="ValidatePackageReleaseNotes" Condition="'$(PackageReleaseNotes)' != ''">
+    <Error Condition="$(PackageReleaseNotes.Length) &gt; 35000"
+      Text="NuGet package release notes contain $(PackageReleaseNotes.Length) characters. Shorten the notes to 35,000 characters or fewer." />
   </Target>
 
   <Import Project="$(MSBuildThisFileDirectory)Version.targets" />

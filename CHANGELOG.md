@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-18
+
+### Fixed
+
+- Shortened the NuGet package release notes to meet NuGet.org's length limit.
+  This package includes the [1.1.0 changes](https://github.com/Azure/Connectors-NET-SDK/blob/v1.1.1/CHANGELOG.md#110---2026-12-14) with no SDK code changes.
+
 ## [1.1.0] - 2026-12-14
 
 ### Added
@@ -474,7 +481,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - SharePoint connector client (generated)
 - Teams connector client (generated)
 
-[Unreleased]: https://github.com/Azure/Connectors-NET-SDK/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/Azure/Connectors-NET-SDK/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/Azure/Connectors-NET-SDK/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/Azure/Connectors-NET-SDK/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Azure/Connectors-NET-SDK/compare/v0.15.0-preview.1...v1.0.0
 [0.15.0-preview.1]: https://github.com/Azure/Connectors-NET-SDK/compare/v0.14.0-preview.1...v0.15.0-preview.1
